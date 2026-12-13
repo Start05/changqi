@@ -1,0 +1,1 @@
+{"name":"changqi-offline","version":"2.1.0","private":true,"type":"module","scripts":{"test":"node tests/all.mjs","build":"node build.mjs"}}

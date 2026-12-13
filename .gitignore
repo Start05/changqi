@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.env*
+*.tfstate*
+*.pem
+*.key
+*.docx
+*.mp4
+*.zip

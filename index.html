@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>常启 · 校园办事助手</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#172f33;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0}button:hover,a:hover{color:#008071}button:active{transform:translateY(1px)}a,.link{color:#00685e;font-weight:600;text-decoration:none}a:hover,.link:hover{text-decoration:underline}svg{vertical-align:middle;flex-shrink:0}h1,h2,h3,p{margin:0}h1{font-size:34px;line-height:1.36;letter-spacing:-.6px}h2{font-size:22px;line-height:1.5}h3{font-size:17px}p{margin:9px 0;line-height:1.8}small,.sub,footer{color:#637676;font-size:13px}.wrap{width:min(1120px,91%);margin:auto}header{background:#fff;border-bottom:1px solid #dfe6e2}.top,nav,#logo,.row,.pair,.primary,.outline,.back,.tile,.tag,.search,.icon,.links{display:flex;align-items:center}.top{height:74px;gap:64px}#logo{font-size:24px;font-weight:800;gap:9px}#logo svg{width:39px}nav{height:100%;gap:36px}nav button{height:100%;border-bottom:3px solid transparent;color:#596968;padding:4px 2px 0}nav .active{border-color:#057468;color:#00685e;font-weight:700}#mode{margin-left:auto;font-size:13px;color:#486260}#mode:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#0c937c;margin-right:9px;box-shadow:0 0 0 4px #e5f4ec}main.wrap{min-height:67vh;padding:30px 0 42px}.hero{position:relative;isolation:isolate;background:linear-gradient(105deg,#dbeee8,#e1f1e9 46%,#cde8e5);border-radius:24px;overflow:hidden;padding:44px 4.3% 42px}.campus{position:absolute;z-index:-1;bottom:0;right:0;width:54%;height:auto}.hero h1{font-size:clamp(30px,3vw,42px);margin:9px 0 24px;letter-spacing:-1.5px}.eyebrow{font-size:13px;letter-spacing:2px;color:#17685f;font-weight:650}.search{border-radius:14px;background:white;box-shadow:0 5px 15px #123d3510;border:1px solid #d6e4df;padding:7px 8px 7px 18px;gap:11px;max-width:670px}.hero .search{width:60%}.search:focus-within{outline:2px solid #589e91}.search input{min-width:0;flex:1;height:42px;padding:0;border:none;background:transparent;outline:none;font-size:16px}input::placeholder{color:#82918d}.primary,.outline{justify-content:center;gap:8px;border-radius:10px;min-height:42px;padding:9px 18px;font-weight:600;white-space:nowrap}.primary{color:white;background:#00685e}.primary:hover{background:#00564c;color:white}.outline{background:#fff;border:1px solid #bed4cd;color:#14695f}.links{gap:18px;margin-top:17px;font-size:13px;color:#345b55;flex-wrap:wrap}.links button{border-bottom:1px solid #82aca4}.pair{justify-content:space-between;gap:16px}.row{gap:12px;flex-wrap:wrap}.section{margin:30px 0 16px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile,.box,.inline{background:white;border:1px solid #dfe7e3;border-radius:16px}.tile{text-align:left;padding:23px 18px;gap:14px;transition:box-shadow .18s,border-color .18s}.tile:hover,.inline:hover{border-color:#76b2a5;box-shadow:0 4px 14px #1841390a}.tile small{display:block;margin-top:3px;font-size:13px}.tile>svg{margin-left:auto;color:#809490}.icon{width:46px;height:46px;background:#e2f3ec;color:#057461;justify-content:center;border-radius:14px;flex:none}.tile:nth-child(3n+2) .icon{background:#e8effb;color:#4268a7}.tile:nth-child(3n) .icon{background:#fcf0dd;color:#af6824}.inline{display:flex;width:100%;text-align:left;padding:17px 22px;align-items:center;gap:18px}.inline span{color:#24685f;font-size:14px;font-weight:600}.inline>svg{margin-left:auto}.box{padding:26px 30px;margin-bottom:16px}.split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}.back{color:#476965;font-size:14px;margin-bottom:18px;gap:6px}.tag{display:inline-flex;background:#e7f4ee;color:#0b6b5e;font-size:13px;border-radius:7px;padding:4px 10px;gap:6px}h1+.sub,h2+.sub{margin-top:6px}.space{margin:20px 0}.callout{padding:15px 18px;background:#f1f7f4;border-left:3px solid #2a8875;border-radius:4px;font-size:14px;margin:18px 0;line-height:1.8}.field{display:block;margin:17px 0;font-weight:550;font-size:14px}.field input,.field select,#filter{appearance:auto;display:block;width:100%;margin-top:7px;border:1px solid #cbdad5;border-radius:9px;padding:11px 12px;background:#fff;font-weight:400;font-size:16px;height:47px}.field em{font-size:12px;font-style:normal;color:#097869;margin-left:12px}.check{padding:12px 0;display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #edf1ef}.check b{white-space:nowrap;font-size:13px}.ok{color:#056954}.ask{color:#965800}.fix,.missing{color:#b04429}.todo{display:block;padding:9px 0}.todo input{width:17px;height:17px;margin-right:12px;vertical-align:middle;accent-color:#087466}.todo:has(:checked){color:#63857c;text-decoration:line-through}ol{padding-left:23px;margin-bottom:3px}li{padding:4px 0 6px 4px}li::marker{color:#0d796d;font-weight:bold}summary{cursor:pointer;color:#106959}details{padding:14px 0;border-bottom:1px solid #e6edeb;overflow-wrap:anywhere}.answer{font-size:17px;line-height:1.95;max-width:820px}.source{margin:17px 0;font-size:14px;overflow-wrap:anywhere}.quiet{color:#5a7470;font-size:14px}.question{margin:22px 0}.question form{max-width:none}.bar{margin-bottom:22px}.box h2+.source{margin-top:10px}.consent{font-size:13px;margin:8px 0 0;color:#566b68}.wide{width:100%}dialog{color:inherit;border:none;padding:30px;width:min(480px,90%);border-radius:20px}dialog::backdrop{background:#132e325e}footer.wrap{border-top:1px solid #dce6e1;padding:18px 0 30px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.printonly{display:none}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.top{gap:30px}.hero .search{width:74%}.hero{padding:32px}.campus{width:46%}.links{gap:12px}.split{grid-template-columns:1fr}.box{padding:22px}.tile{padding:18px 15px}}
+@media(max-width:700px){.wrap{width:92%}.top{height:auto;flex-wrap:wrap;gap:6px;padding-top:12px}#logo{font-size:21px}#logo svg{width:33px}nav{order:3;width:100%;justify-content:space-around;height:44px;gap:0}.hero{padding:23px 18px 102px;border-radius:17px}.hero h1{font-size:26px;margin:8px 0 17px}.eyebrow{font-size:11px}.hero .search{width:100%}.campus{width:70%;max-width:325px;bottom:-12px}.links{font-size:12px;gap:9px;margin-top:12px;max-width:74%}.links span,.search>svg{display:none}.search{padding:6px 6px 6px 10px;gap:3px}.search input{font-size:15px;min-height:34px}.primary,.outline{padding:8px 13px;font-size:14px}.grid{grid-template-columns:1fr;gap:10px}.tile{padding:13px 16px}.tile h3{font-size:16px}.tile small{margin-top:0}h1{font-size:25px}h2{font-size:19px}main.wrap{padding:17px 0 25px}.box{padding:18px}.inline{gap:9px;padding:12px}.inline span{white-space:nowrap}.answer{font-size:16px}.section{margin-top:21px}}
+@media print{header,.noprint,button,.back,.question,dialog{display:none!important}.printonly{display:block}.wrap{width:100%}.split{display:block}.box{border:none;padding:0 0 8px;margin-bottom:10px}body{font-size:12px;background:white}main.wrap{padding:0}.todo,.check,li{padding:4px 0}.callout,.source,.space{margin:8px 0}.todo{text-decoration:none}footer{font-size:10px}.source a::after{content:" " attr(href);font-size:9px}h2{font-size:16px}}
+
+.choices{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.choices button{margin:0}.callout strong{color:#075d55}
+</style>
+<body><header><div class="wrap top"><button id="logo" onclick="home()"><svg viewBox="0 0 44 44"><path fill="#00685e" d="M4 13Q4 4 14 4H30Q40 4 40 14V27Q40 36 31 36H20L10 42V35Q4 34 4 27Z"/><path d="M11 26L19 14L25 24L29 18L34 26" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/><circle cx="29" cy="12" r="3.5" fill="#ffbf65"/></svg>常启</button>
+<nav><button id="home" onclick="home()">校园问答</button><button id="hall" onclick="hall()">办事大厅</button><button id="lib" onclick="library()">政策库</button></nav>
+<button id="mode" onclick="about()">本地计算</button></div></header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="wrap">常启　/　常州工学院校园服务原型<span>仅供办事准备参考，实际办理以最新通知与受理单位审核为准。</span></footer>
+<dialog id="modal"></dialog>
+<script>const charter={
+  "第二条": "学校名称为常州工学院，英文名 Changzhou Institute of Technology，简称 CIT。",
+  "第三条": "学校法定住所位于江苏省常州市辽河路 666 号。校区设置以官网现行介绍为准。",
+  "第九十条": "学生有权使用教育资源、参加社会服务与学生团体、申请各类资助、获得公正评价，并就有关处理提出申诉。",
+  "第九十一条": "学生应遵守法规与校纪，完成规定学业，按规定缴费并履行资助义务，尊敬师长、遵守行为规范。",
+  "第九十二条": "学校设置学生申诉处理委员会，学生可以就处理或处分陈述、申辩及申诉。",
+  "第一百一十九条": "校徽为长方形证章。学生佩戴白底红字，教职工佩戴红底白字。",
+  "第一百二十条": "校标设计包含中英文校名以及大树、语林等元素。",
+  "第一百二十一条": "校旗有红色与白色两种标准底色，长宽比为 13 比 12。",
+  "第一百二十二条": "校歌名为《大树下语林旁》。",
+  "第一百二十三条": "每年 4 月 21 日是校庆日。",
+  "第一百二十七条": "学校党委会授权常委会解释章程。",
+  "学校简介": "校训为“教会学成、守正有为”，校风为“团结、严谨、求是、创新”。"
+}
+;
+const book='https://xxxy.czu.cn/_upload/article/files/8f/f2/934f999443979e9a21f065a578ac/74ff4813-317f-4b85-9dab-959f1b40735e.pdf'
+const list=[
+ {id:'exam',name:'缓考申请',group:'考试',icon:'clock',desc:'区分理论考试与实践环节',scope:'本科课程 · 须核对本次考务通知',
+  source:'教务处 · 2025–2026 学年第二学期期末考核通知',url:'https://jwc.czu.cn/2026/0616/c582a175378/page.htm',
+  extra:['学生手册 · 缓考规定（历史版）',book],
+  answer:'因病或特殊情况无法参加考试，应申请缓考并提供相应证明。上学期期末通知明确，实践性环节不办理缓考。请核对本次考务通知，普通请假不能代替缓考。',
+  train:'缓考怎么办|考试延期申请|能否推迟考试|因病参加不了考试|错过考试如何补办|明天有考试去不了|考试能延后吗|暂缓考试证明',
+  fields:[['course','课程类型','理论考试','实践性环节','不确定'],['why','申请原因','因病','其他特殊原因'],['proof','相应证明','已备齐','还没有','不确定']],
+  steps:['查看本次考务通知，向所在学院确认课程能否缓考。','准备缓考申请表与相应证明，按学院要求提交。','确认审批结果和后续考试安排。突发情况请立即联系学院。']},
+ {id:'major',name:'转专业申请',group:'学籍',icon:'swap',desc:'核对学分限制与考核路径',scope:'2026–2027 学年 · 本科生普通路径',
+  source:'教务处《转专业工作通知》校教〔2026〕16 号',url:'https://jwc.czu.cn/2026/1026/c583a178753/page.htm',
+  extra:['《本科生转专业管理办法》第八至十五条','https://www.czu.cn/2026/0108/c146a169955/page.htm'],
+  answer:'仅凭绩点不能定资格。本轮申请期为 2026 年 11 月 23 至 27 日，现已结束。已修学分达到培养方案总学分的三分之二及以上属于限制情形。已申请者还需按拟转入年级核对考核安排。',
+  train:'转专业要求|想换专业|转入其他学院|换个专业可以吗|转系怎么办|转到电子工程|绩点转专业|专业变更条件',
+  fields:[['applied','本轮申请进度','已按期提交','未提交','不确定'],['year','拟转入的年级','一年级','二年级及以上'],['earned','已修满学分',500],['total','培养方案总学分',500],['special','是否涉及特殊项目、退役复学等情形','否','是或不确定']],
+  steps:['按校级办法第九条核查学籍、招生类型、学分及转专业经历。','本轮已截止。原申请材料为三份审批表，特定情形还需证明。','已提交者核对转入学院考核方案，未提交者关注下一轮。']},
+ {id:'cert',name:'在读证明',group:'证明',icon:'paper',desc:'自助打印和人工补充路径',scope:'赫特福德学院指引 · 其他学院须确认',
+  source:'赫特福德学院《在读证明申请流程》2026 年 7 月',url:'https://hc.czu.cn/2026/0703/c10261a176203/page.htm',
+  extra:['常州工学院教务处','https://jwc.czu.cn/'],
+  answer:'日常在读证明及中文成绩单可先查教务处在线自助打印入口。赫特福德学院学生如遇信息不全，可向产教融合大楼 C407 教务办补充信息。其他学院请联系本院教务办。',
+  train:'在读证明在哪里开|打印中文成绩单|本科电子证明|英文绩点说明下载|如何获取学籍证明|怎么开在校证明|打印机还能用吗|出国需要英文成绩单',
+  fields:[['level','所属学院','赫特福德学院','其他学院'],['kind','办理情况','日常证明，信息齐全','申研或信息不全','英文材料等其他需求']],
+  steps:['从教务处或教务系统登录页查找在线自助打印。','核对年级及学籍，确认接收单位的格式要求。','需补充内容时联系所属学院，人工办理按要求盖章。']},
+ {id:'leave',name:'请假办理',group:'日常',icon:'calendar',desc:'按天数提示审批与备案路径',scope:'校内普通教学活动 · 历史指南',
+  source:'常州工学院《学习指南》第 53、54 问（历史版）',url:'https://jwc.czu.cn/_upload/article/files/28/4c/52caf3764e63bf2977c19ed64406/730eadba-d721-46fa-a504-d84092b2faf8.pdf#page=38',
+  answer:'校内普通请假应准备书面申请和证明。病假涉及校医务室或县级以上医院证明。校外实习与学校重大活动另有流程，课程考核应另查缓考。请向学院核实现行规定。',
+  train:'请病假|事假要找谁|学生请假流程|缺课怎么办|几天假谁审批|病假证明材料|上课去不了要请假|请两天假',
+  fields:[['type','假别','病假','事假'],['days','请假天数',365],['paper','病假证明（校医务室或县级以上医院）','已有','没有','不确定']],
+  steps:['向所在学院说明时间和事由，按现行要求提交材料。','根据时长办理审批和备案。涉及考试另查缓考。','返校后按学院要求确认销假。']},
+ {id:'award',name:'国家奖学金',group:'奖助',icon:'medal',desc:'核对双排名与特殊申请路径',scope:'全日制本科 · 以当年通知为准',
+  source:'教育部、财政部《本专科生国家奖学金评审办法》',url:'https://www.moe.gov.cn/srcsite/A05/s7505/201909/t20190930_401817.html',
+  extra:['常州工学院学工处 · 国家奖学金申请流程','https://xsc.czu.cn/2021/0303/c8311a95687/page.htm'],
+  answer:'面向二年级及以上特别优秀的学生。常规路径要求学习和综合考评排名均在前 10%。未双进前 10% 但均在前 30% 且表现非常突出者，可咨询特殊申请路径，需准备相应证明。',
+  train:'国奖评选|国家奖学金排名|奖学金条件|成绩优秀奖励|综合测评排名|拿国奖|国奖能不能报|申请奖学金',
+  fields:[['year','年级','大一','大二及以上'],['rank','学习排名与综测排名','均在前 10%','均在前 30% 但未双进前 10%','其他或未知']],
+  steps:['核对当年学院通知及适用范围。','由学院核验两项排名及其余条件，特殊申请准备突出表现证明。','按通知填报，跟进评审和公示。']},
+ {id:'aid',name:'国家助学金',group:'奖助',icon:'heart',desc:'了解资助对象和咨询渠道',scope:'全日制本科 · 以当年通知为准',
+  source:'常州工学院学工处 · 家庭经济困难学生认定流程',url:'https://xsc.czu.cn/2021/0303/c8311a95689/page.htm',
+  extra:['国家奖助学金政策调整通知','https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202410/t20241029_1159726.html'],
+  answer:'国家助学金用于帮助家庭经济困难学生完成学业。全日制在校退役士兵学生有专门规定。请向学院核对当年认定与申请流程，无需在这里提供家庭信息。',
+  train:'申请国家助学金|助学金发放|经济困难学生资助|困难认定|贫困生补助|家庭困难补贴|怎样申请助学金|退役士兵资助',
+  fields:[['path','想了解哪条路径','普通申请','退役士兵政策','暂不确定']],
+  steps:['查看本学年学生资助通知。','向学院咨询适用路径及所需证明。','只通过学校指定渠道提交个人材料。']},
+ {id:'appeal',name:'学生申诉',group:'权益',icon:'chat',desc:'查找书面申诉依据和受理方',scope:'校内处理或处分决定',
+  source:'教育部令第 41 号，第六十、六十一、六十四条',url:'https://www.moe.gov.cn/srcsite/A02/s5911/moe_621/201702/t20170216_296385.html',
+  answer:'对学校处理或处分决定有异议，一般自接到决定书之日起 10 日内向学校学生申诉处理委员会书面申诉。请立即核实送达日期和文书告知情况，具体期限由受理方确认。',
+  train:'学生申诉期限|对处分不服|处理决定有异议|怎么申诉|处分复查|申诉委员会|书面申诉材料|收到处分决定书',
+  fields:[['stage','当前情况','收到处理或处分决定书','已收到复查结论','送达或期限不清']],
+  steps:['保留收到的文书，核对送达日期及权利告知。','尽快向受理方核实具体程序，不要等待线上预检。','按要求提交书面材料并保留收件记录。']}
+]
+const byId=Object.fromEntries(list.map(x=>[x.id,x]))
+function inspect(id,v){
+ const a=byId[id],checks=[],items=[]
+ function check(state,label){checks.push({state,label})}
+ const ok=t=>check('ok',t),ask=t=>check('ask',t),fix=t=>check('fix',t)
+ const missing=a.fields.filter(([k,l,...opts])=>{
+   if(k==='total'&&+v.total<=0)return true
+   if(id==='leave'&&k==='paper'&&v.type!=='病假')return false
+   if(typeof opts[0]!=='number')return !opts.includes(v[k])
+   return !/^\d+(?:\.\d{1,2})?$/.test(String(v[k])) || +v[k]>opts[0] || (k==='days'&&(!Number.isInteger(+v[k])||+v[k]<1))
+ })
+ if(missing.length)return {state:'missing',checks:missing.map(f=>({state:'ask',label:'请补充或核对'+f[1]})),items:[]}
+ if(id==='exam'){
+   if(v.course==='理论考试')ok('已选择理论考试，须确认本次考务通知')
+   else ask(v.course==='实践性环节'?'上学期通知不办理实践环节缓考，请先联系学院':'请学院核实课程考核类型')
+   const doc=v.why==='因病'?'病情证明':'相应事由证明'
+   if(v.course!=='理论考试'){items.push('本次课程考核要求','学院答复记录')}
+   else{
+    v.proof==='已备齐'?ok(doc+'已准备'):v.proof==='不确定'?ask('请确认'+doc+'是否符合要求'):fix('还需准备'+doc)
+    items.push('缓考申请表',doc,'审批结果记录')
+   }
+ }else if(id==='major'){
+   if(+v.earned>+v.total)ask('已修学分大于方案总学分，请先核对统计口径')
+   if(v.applied==='未提交')fix('本轮申请已截止，请关注下一轮通知')
+   else if(v.applied==='不确定')ask('向转出学院确认是否已受理')
+   else ok('自述已在申请期内提交')
+   if(v.special!=='否')ask('特殊情形请学院按专门条款审核')
+   else if(+v.earned<=+v.total){
+    if(Math.round(v.earned*100)*3>=Math.round(v.total*100)*2)fix('已修学分达到或超过总学分的三分之二，触及第九条限制')
+    else ok('已修学分低于总学分的三分之二')
+    if(v.applied==='已按期提交')ask(v.year==='一年级'?'常规路径为初试、复试各占一半，另核对学院要求':'常规路径直接进入学院复试，另核对学院要求')
+   }
+   items.push('培养方案与已修学分记录',v.applied==='已按期提交'?'申请受理记录与考核通知':'下一轮工作通知','接收学院实施方案')
+ }else if(id==='cert'){
+   if(v.level==='赫特福德学院'&&v.kind==='日常证明，信息齐全')ok('可以先尝试在线自助打印')
+   else ask('请联系所属学院教务办核实办理方式')
+   items.push('最新学籍信息','接收单位的语言与格式要求')
+ }else if(id==='leave'){
+   const n=+v.days
+   if(v.type==='病假'){items.push('校医务室或县级以上医院证明');v.paper==='已有'?ok('自述已备病假证明'):v.paper==='没有'?fix('还需准备病假证明'):ask('确认病假证明')}
+   else items.push('事假相关证明')
+   if(n===1)ok('按历史指南，一天以内由辅导员批准')
+   else if(n<=7)ok('按历史指南，由二级学院分管院长或书记批准')
+   else ask('超过一周，按历史指南由二级学院审核后报教务处批准')
+   items.push('书面申请与起止日期','期满后销假')
+ }else if(id==='award'){
+   v.year==='大一'?fix('评审办法面向二年级及以上学生'):ok('符合年级范围')
+   if(v.rank==='均在前 10%')ok('满足所列常规成绩条件')
+   else if(v.rank.includes('30%')){ask('如有特别突出表现，请向学院核实特殊申请路径');items.push('突出表现证明')}
+   else ask('请学院核验常规排名及课程成绩')
+   ask('其余条件与当年名额由学院审核');items.push('学习与综测排名记录','当年评选通知')
+ }else if(id==='aid'){
+   ask(v.path==='退役士兵政策'?'咨询学生资助部门核验专项政策':'向学院资助老师确认当年认定与申请程序')
+   items.push('本学年资助通知','学院要求的材料目录')
+ }else{
+   ask(v.stage==='已收到复查结论'?'后续程序请查第六十二条，勿套用首次申诉期限':'请立即向校学生申诉处理委员会核实受理时限')
+   items.push('文书及送达记录','书面诉求与相关佐证')
+ }
+ return {state:checks.some(c=>c.state==='fix')?'fix':checks.some(c=>c.state==='ask')?'ask':'ok',checks,items}
+}
+
+const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[^\u4e00-\u9fffa-z0-9.]/g,'')
+const grams=s=>{s=normalize(s);return [...s].slice(1).map((_,i)=>s.slice(i,i+2))}
+const articles=Object.keys(charter),numbers=Object.fromEntries([2,3,90,91,92,119,120,121,122,123,127].map((x,i)=>[x,articles[i]]))
+function index(rows){
+ const tf=rows.map(s=>{const m=new Map;for(const t of grams(s))m.set(t,(m.get(t)||0)+1);return m})
+ const len=rows.map(x=>grams(x).length),mean=len.reduce((a,b)=>a+b)/rows.length,df=new Map
+ for(const m of tf)for(const k of m.keys())df.set(k,(df.get(k)||0)+1)
+ return q=>{const tokens=[...new Set(grams(q))]
+ return tf.map((m,i)=>[i,tokens.reduce((score,k)=>{
+    const f=m.get(k)||0,d=df.get(k)||0
+    return score+Math.log(1+(rows.length-d+.5)/(d+.5))*2.5*f/(f+1.5*(.25+.75*len[i]/mean))
+ },0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1])}
+}
+const full=index(articles.map(k=>k+charter[k]))
+const serviceRank=index(list.map(x=>x.name+x.desc+x.answer))
+// Train a nearest-centroid text classifier locally from labelled short questions.
+function unit(v){let l=Math.hypot(...v.values())||1;for(const [k,n] of v)v.set(k,n/l);return v}
+function features(s){
+ let v=new Map
+ for(let k of grams(s))v.set(k,1)
+ for(let k of normalize(s))v.set(k,.27)
+ return unit(v)
+}
+const centers=list.map(a=>{
+ const sum=new Map
+ for(const s of a.train.split('|'))for(const [k,n] of features(s))sum.set(k,(sum.get(k)||0)+n)
+ return unit(sum)
+})
+function rank(q){
+ let v=features(q)
+ let sim=centers.map((m,i)=>[i,[...v].reduce((z,[k,n])=>z+n*(m.get(k)||0),0)]).sort((a,b)=>b[1]-a[1])
+ let rrf=list.map(()=>0)
+ for(let route of [sim,serviceRank(q)])route.slice(0,3).forEach(([i,s],j)=>{if(s>0)rrf[i]+=1/(5+j)})
+ return sim.map(([i,s])=>({id:list[i].id,s,score:rrf[i]+s})).sort((a,b)=>b.score-a.score)
+}
+const hints={exam:/缓考|延考|推迟考试|考试延期|考试延后|不能参加考试|考不了试|考不成|推迟考核|延迟考核|缺考|错过.{0,3}考/,major:/转专业|换专业|转系|转入.{0,6}专业|转到.{0,6}专业/,cert:/成绩明细|在读证明|在校证明|成绩单|学籍证明|绩点说明|电子证明|学校.{0,4}读书.{0,3}证明|在校.{0,5}证明/,leave:/请假|病假|事假|请.{1,4}天假|缺课|上课.{0,4}去不了|不能到课|无法到课|请个假/,award:/奖学金|国奖/,aid:/助学金|困难认定|困难补助|贫困生.{0,6}补助|家庭经济困难|经济拮据|家庭贫困|生活费不足/,appeal:/申诉|处分不服|处分决定|处理决定有异议|处分.{0,8}(重新审查|复核|复查)/}
+const topics={'校庆':'第一百二十三条','校区':'第三条','学校地址':'第三条','英文名':'第二条','校址':'第三条','权利':'第九十条','义务':'第九十一条','社团':'第九十条','校徽':'第一百一十九条','校标':'第一百二十条','校歌':'第一百二十二条','校旗':'第一百二十一条','校风':'学校简介','校训':'学校简介','谁解释':'第一百二十七条'}
+function match(question){
+ const q=normalize(question).replace(/学生.{0,4}什么义务/,'学生义务')
+ if(!q||/下雨|下雪|纳新|打款|天气|彩票|外卖|股票|几路车|吃什么|工资|手机号|密码|分数线|预测|到账|发多少钱|多少钱|具体金额|名单|演出|晚会|节目单|活动安排|录取结果|到卡|宿舍|wifi|研究生奖学金|研究生缓考|成绩单造假|奖学金金额|食堂|校车|快递|研究生请假|励志奖学金/.test(q))return []
+ const exact=articles.find(k=>q.includes(k))||numbers[q.match(/第(\d+)条/)?.[1]]
+ if(exact)return [exact];if(/第[零一二三四五六七八九十百0-9]+条/.test(q))return []
+ const ids=Object.keys(hints).filter(id=>hints[id].test(q))
+ const ranked=rank(q)
+ if(ids.length)return ranked.filter(x=>ids.includes(x.id)).map(x=>x.id)
+ const topic=Object.keys(topics).find(t=>q.includes(t))
+ if(topic)return [topics[topic]]
+ if(ranked[0].s>=.24&&ranked[0].s-ranked[1].s>=.06)return [ranked[0].id]
+ const hit=full(q)[0]
+ if(hit&&hit[1]>=7.3&&grams(q).filter(t=>charter[articles[hit[0]]].includes(t)).length>=2)return [articles[hit[0]]]
+ return []
+}
+function prefill(id,q){
+ q=normalize(q)
+ const v={}
+ if(id==='exam'){
+   if(q.includes('理论考试'))v.course='理论考试'
+   if(/实习|实践性环节|课程设计/.test(q))v.course='实践性环节'
+   if(/病|发烧|住院/.test(q))v.why='因病'
+   if(/没有证明|没开证明|没有病情证明|没有医院证明|没证明/.test(q))v.proof='还没有'
+ }
+ if(id==='major'){
+  for(const [key,re] of [['earned',/已修(?:满)?(\d+(?:\.\d+)?)/],['total',/总学分(?:为|是)?(\d+(?:\.\d+)?)/]]){
+   const m=q.match(re);if(m&&+m[1]<=500)v[key]=m[1]
+  }
+  if(/已按期提交|已提交/.test(q))v.applied='已按期提交'
+  if(/转入一年级/.test(q))v.year='一年级'
+  if(/转入[二三四]年级/.test(q))v.year='二年级及以上'
+ }
+ if(id==='leave'){
+  if(/病假|生病/.test(q))v.type='病假'
+  if(q.includes('事假'))v.type='事假'
+  const m=q.match(/(\d+)天/)
+  if(m&&+m[1]<=365&&!q.includes('.'))v.days=m[1]
+ }
+ if(id==='cert')for(const k of byId.cert.fields[1].slice(2))if(q.includes(k))v.kind=k
+ if(id==='award'&&q.includes('大一'))v.year='大一'
+ return v
+}
+
+
+// 在单一事项检索之外处理缺少奖项名称的提问。
+function awardChoice(text){
+ const q=normalize(text)
+ if(/奖学金|国奖|奖励/.test(q)&&/金额|多少钱|多少元|到账|打款|名单|名额|发多少|几块钱/.test(q))return 'live'
+ if(/校级奖学金|学校奖学金|校奖学金|校内奖学金|学院奖学金/.test(q))return 'school'
+ if(/金额|多少元|多少钱|到账|打款|名单|名额|研究生|励志奖学金|国奖|国家奖学金|助学金|转专业|竞赛|比赛|奖学金和/.test(q))return ''
+ if(/奖励|奖学金|拿奖|获奖/.test(q)&&/绩点|成绩|排名|排在|综测|综合测评|学习|奖学金/.test(q))return 'ask'
+ return ''
+}
+function focusStep(id,text){
+ const q=normalize(text)
+ const map={exam:[1,0,0],major:[1,2,0],cert:[1,2,0],leave:[0,0,0],award:[1,1,0],aid:[1,1,0],appeal:[2,1,0]}
+ const k=/材料|交什么|带什么|准备|证明文件|还没有证明/.test(q)?0:/找谁|部门|受理|哪里办|交给谁|联系谁/.test(q)?1:2
+ return {index:map[id][k],label:['材料提示','办理提示','先看这一步'][k]}
+}
+
+const icons={
+clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2',
+swap:'M3 7h17l-4-4M21 17H4l4 4M3 7l4 4M21 17l-4-4',
+paper:'M6 2h8l5 5v15H5V2h1 M14 2v6h5 M9 12h6M9 16h5',
+calendar:'M4 5H20V21H4Z M8 3v4 M16 3v4 M4 10H20 M9 15l2 2 4-4',
+medal:'M18 9a6 6 0 1 1-12 0 6 6 0 1 1 12 0 M8 14 6 22l6-3 6 3-2-8',
+heart:'M12 21 4 13C-3 5 7 0 12 7 17 0 27 5 20 13Z',
+chat:'M3 4h18v13H10l-6 4V4 M8 9h8M8 13h5',
+right:'M9 6l6 6-6 6',left:'M15 6l-6 6 6 6',arrow:'M3 12h17m-6-6 6 6-6 6',search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',book:'M12 6Q7 2 2 4v15q6-2 10 2 4-4 10-2V4Q17 2 12 6v15'}
+function icon(name,size=22){return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[name]+'"/></svg>'}
+function campus(){
+ let block=(x,y,w,h,n,r)=>`<g transform="translate(${x} ${y})"><rect width="${w}" height="${h}" fill="#c77751"/><path d="M-7 0H${w+7}l-13-16H6Z" fill="#1e5053"/><path d="M-6 2H${w+6}M0 ${h-6}H${w}" stroke="#ffe3b5" stroke-width="5"/>${Array.from({length:n*r},(_,i)=>`<g transform="translate(${(i%n+.5)*w/n-5} ${Math.floor(i/n)*(h-14)/r+11})"><rect width="11" height="17" fill="#ffe5b9"/><rect x="1" y="2" width="9" height="14" fill="#335960"/><path d="M5 2v14M1 7h9" stroke="#ffdbab"/></g>`).join('')}</g>`
+ let tree=(x,y,s,color)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0v-60" stroke="#254748" stroke-width="5"/><path d="M0-97C-13-94-25-49-21-31Q-19-11 0-13Q22-12 21-38C21-60 9-97 0-97" fill="${color}"/><path d="M0-5V-72M0-35l-12-20M0-44l11-17" fill="none" stroke="#143f40" opacity=".4" stroke-width="2"/></g>`
+ return `<svg class="campus" viewBox="0 0 610 330" aria-hidden="true">
+ <circle cx="442" cy="131" r="84" fill="#ffcf85"/>
+ <g fill="#fff" opacity=".66"><path d="M261 83q8-9 28-9a28 28 0 0 1 52-4q23-6 33 13Z"/><path d="M451 116q7-9 31-10a26 26 0 0 1 49-6q28-2 40 16Z"/></g>
+ <path d="M35 239Q125 207 178 168T278 149T422 174Q466 150 527 137T610 99V330H35Z" fill="#acd4c9"/>
+ <path d="M18 258Q120 190 201 203T376 178T486 193Q538 156 610 154V330H18Z" fill="#79b7a7"/>
+ <path d="M173 122q11-5 19 5 4-12 18-12M207 96q8-3 14 4 3-8 12-9M538 56q7-1 12 5 3-7 12-8" stroke="#34615f" stroke-width="2.6" fill="none"/>
+ ${tree(217,258,1,'#4a8f7b')}${tree(550,247,1.3,'#478a78')}${block(220,191,318,84,15,3)}${block(278,159,205,108,9,3)}
+ <path d="M343 197V112L379 84 415 112V197" fill="#b85f3e"/>
+ <path d="M330 115L379 74 428 115H416L379 88 342 115Z" fill="#214749"/><path d="M379 80V45" stroke="#295559" stroke-width="3"/><path d="M379 46q20 8 32 0v17q-13 8-32 0Z" fill="#da6340"/>
+ <circle cx="379" cy="127" r="18" fill="#fff0c8" stroke="#894833" stroke-width="3"/><path d="M379 115V127L388 132" stroke="#214749" stroke-width="3" fill="none"/>
+ <path d="M312 183L379 149 446 183Z" fill="#ffe8bd" stroke="#285157" stroke-width="6"/><rect x="321" y="186" width="116" height="77" fill="#824937"/>
+ <path d="M362 263v-42a17 17 0 0 1 34 0v42Z" fill="#203e42"/>${[325,342,404,421].map(x=>`<path d="M${x} 186h12v75h-12Z" fill="#ffe7be"/>`).join('')}
+ <path d="M316 261H441L457 277H302Z" fill="#f1c69b"/><path d="M311 267H447M306 273H452" stroke="#c5916c" stroke-width="2"/>
+ ${[120,151,181,204,254,284,475,503,542,577,605].map((x,i)=>tree(x,282+i%3*4,[.55,.82,1.1,.75,1.04,.62,.73,1,1.12,1.48,1.08][i],['#246656','#348572','#155a53'][i%3])).join('')}
+ <path d="M0 330Q97 267 176 268T373 282L430 279Q519 276 610 239V330Z" fill="#468d74"/><path d="M357 277C371 295 211 301 208 330H374C307 301 447 300 408 277Z" fill="#f8d496"/>
+ <path d="M15 330Q50 308 107 302T204 313L164 330M405 330Q445 287 501 293Q575 241 610 267V330Z" fill="#15564f"/>
+ </svg>`
+}
+
+function docLink(k){
+ const intro=k==='学校简介'
+ return '<a target="_blank" rel="noreferrer" href="'+(intro?'https://www.czu.cn/12/list.htm':'https://gjyj.czu.cn/_upload/article/files/21/9f/878f5f854eb9aff3f355effbe190/f58a28ad-19c6-4003-8eae-3400216b5910.pdf')+'">'+(intro?'常州工学院官网 · 学校简介':'《常州工学院章程》公开版 · 条文摘要')+' ↗</a>'
+}
+const $=id=>document.getElementById(id), app=$('app')
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+let question='',answers=[]
+function page(id,body){
+
+ for(let n of ['home','hall','lib'])$(n).className=n===id?'active':''
+ app.innerHTML=body;window.scrollTo(0,0)
+}
+function box(q=''){
+ return `<form class="search" onsubmit="event.preventDefault();ask($('q').value)">${icon('search')}<input id="q" onkeydown="if(event.key==='Enter'&&!event.isComposing){event.preventDefault();ask(this.value)}" aria-label="校园问题" maxlength="180" required autocomplete="off" placeholder="输入问题，例如因病如何申请缓考？" value="${esc(q)}"><button type="button" onclick="ask($('q').value)" class="primary">提问 ${icon('arrow',18)}</button></form>`
+}
+function cards(rows){
+ return '<div class="grid">'+rows.map(a=>`<button class="tile" onclick="openForm('${a.id}',false)"><span class="icon">${icon(a.icon,25)}</span><span><h3>${a.name}</h3><small>${a.desc}</small></span>${icon('right',18)}</button>`).join('')+'</div>'
+}
+function home(){
+ page('home',`<section class="hero">${campus()}<div class="eyebrow">常州工学院　 /　 校园办事助手</div>
+ <h1>有事要办？问问常启</h1>${box()}
+ <div class="links"><span>试试问</span>${['理论考试因病想缓考，还没有证明','绩点 3.2 能转专业吗','绩点排在前列有没有奖励'].map(q=>`<button onclick="ask('${q}')">${q}</button>`).join('')}</div></section>
+ <div class="section pair"><h2>常用事项</h2><button class="link" onclick="hall()">全部 7 项 ${icon('right',16)}</button></div>
+ ${cards(list.slice(0,6))}
+ <div class="section"><h2>政策问答</h2></div>
+ <div class="grid">${['奖学金和助学金有什么区别？','对学校处分不服怎么办？','学生享有哪些权利？'].map(q=>`<button class="inline" onclick="ask('${q}')">${q}${icon('right',16)}</button>`).join('')}</div>`)
+}
+function hall(){
+ page('hall','<h1>办事大厅</h1><p class="sub">选择事项，先核对适用范围，再生成个人准备清单。</p><div class="space">'+cards(list)+'</div><div class="callout">核对信息只在当前页面处理。请勿输入姓名、学号或联系方式。这里不会向学校提交申请。</div>')
+}
+function source(a){
+ return `<div class="source">${icon('book',18)}　<a target="_blank" rel="noreferrer" href="${a.url}">${a.source} ↗</a>${a.extra?`<br><a href="${a.extra[1]}" target="_blank" rel="noreferrer">${a.extra[0]} ↗</a>`:''}</div>`
+}
+function library(filter=''){
+ page('lib','<h1>政策库</h1><p class="sub">7 份办事指引、11 条章程摘要与学校简介　 /　资料整理于 2026 年 12 月 13 日</p><input type="search" id="filter" placeholder="输入关键词或条号，例如 申诉、第九十条" aria-label="搜索资料" oninput="filterData(this.value)"><div class="box space" id="results"></div>')
+ $('filter').value=filter;filterData(filter)
+}
+function filterData(q){
+ const f=q.trim()
+ $('results').innerHTML=list.filter(a=>(a.name+a.answer+a.source).includes(f)).map(a=>`<details><summary>${a.name}　<small>${a.scope}</small></summary><p>${a.answer}</p>${source(a)}<button class="link" onclick="openForm('${a.id}',false)">开始预检 →</button></details>`).join('')+articles.filter(k=>(k+charter[k]).includes(f)).map(k=>`<details><summary>${k}　<small>${esc(charter[k].slice(0,30))}…</small></summary><p>${esc(charter[k])}</p><small>《常州工学院章程》${docLink(k)}</small></details>`).join('')||'没有匹配的资料，请换个关键词。'
+}
+function showAnswer(){
+ page('home',`<button class="back" onclick="home()">${icon('left',18)} 返回首页</button><div class="question">${box(question)}</div>
+ <div class="bar pair"><h2>${answers.length>1?'找到多项相关指引':answers.length?'查询结果':'暂时没有可靠依据'}</h2><span class="tag" id="origin">本地检索</span></div>
+ ${answers.map(id=>{let a=byId[id];return a?`<div class="box"><div class="row"><div class="icon">${icon(a.icon)}</div><div><h2>${a.name}</h2><div class="sub">${a.scope}</div></div></div><p class="answer">${a.answer}</p>${stepCard(a)}${source(a)}<button class="primary" onclick="openForm('${id}',true)">核对条件与材料 ${icon('arrow',17)}</button></div>`:`<div class="box"><h3>${id==='学校简介'?'常州工学院学校简介':'《常州工学院章程》'+id}</h3><p class="answer">${esc(charter[id])}</p><small>${docLink(id)}</small></div>`}).join('')||'<div class="box"><h3>当前资料无法回答这个问题。</h3><p>请补充具体事项，例如“国家奖学金”或“国家助学金”，也可以直接联系主管部门。金额、实时名额和个案审批结果需要最新通知。</p><button class="outline" onclick="library()">查看政策库</button></div>'}
+ `)
+}
+function stepCard(a){
+ const {index,label}=focusStep(a.id,question)
+ return `<div class="callout"><strong>${label} · 第 ${index+1} 步</strong><br>${esc(a.steps[index])}</div>`
+}
+function ask(q){
+ if(!q.trim())return
+ question=q.trim()
+ const choice=awardChoice(question)
+ if(choice==='live'){answers=[];showAnswer();return}
+ if(choice)return awardPanel(choice)
+ answers=match(question);showAnswer()
+}
+function awardPanel(choice){
+ const school=choice==='school'
+ page('home',`<button class="back" onclick="home()">${icon('left',18)} 返回首页</button><div class="question">${box(question)}</div>
+ <div class="bar pair"><h2>${school?'核对校级奖学金通知':'你想了解哪一类奖励？'}</h2><span class="tag">本地澄清</span></div>
+ <section class="box"><h2>${school?'请先确认奖项全称和评选学年':'先选奖项，再核对条件'}</h2>
+ <p class="answer">${school?'当前资料未收录校级奖学金评选细则。请向所在学院核实当年通知、评选范围和材料截止日期。国家奖学金的排名条件不能直接套用。':'仅凭绩点或排名无法判断能否获奖。选择国家奖学金可以查看已有指引，校级奖学金需要另查当年的通知。'}</p>
+ <div class="choices">${school?'<button class="outline" onclick="awardPanel(&quot;ask&quot;)">重新选择奖项</button>':'<button class="primary" onclick="ask(&quot;国家奖学金怎么评审&quot;)">国家奖学金 →</button><button class="outline" onclick="awardPanel(&quot;school&quot;)">校级奖学金 →</button>'}</div></section>`)
+}
+function openForm(id,fromQ,values=null){
+ let a=byId[id],v=values||prefill(id,fromQ?question:'')
+ let fields=a.fields.map(([k,label,...opts])=>`<label class="field" id="line-${k}">${label}${k in v&&!values?'<em>从提问预填，请核对</em>':''}
+ ${typeof opts[0]==='number'?`<input type="number" required name="${k}" min="${k==='days'?1:0}" max="${opts[0]}" step="${k==='days'?1:.01}" placeholder="${k==='days'?'填入整数天数':'请输入学分数，最多两位小数'}" value="${esc(v[k]??'')}">`:`<select required name="${k}"><option value="">请选择</option>${opts.map(o=>`<option ${v[k]===o?'selected':''}>${o}</option>`).join('')}</select>`}</label>`).join('')
+ page('hall',`<button class="back" onclick="${fromQ?'showAnswer()':'hall()'}">${icon('left',18)} 返回${fromQ?'查询结果':'办事大厅'}</button>
+ <div class="bar"><h1>${a.name}</h1><div class="sub">${a.scope}</div></div>
+ <div class="split"><form class="box" id="intake"><h2>核对办理条件</h2>${fields}
+ <button type="button" id="prepare" class="primary wide">生成准备清单 ${icon('arrow',18)}</button><div class="consent">信息仅用于本页核对，不会提交到学校。</div></form>
+ <aside class="box"><span class="tag">政策依据</span><p>${a.answer}</p>${source(a)}<button class="link" onclick="ask('${a.name}怎么办')">返回问答查看指引 →</button></aside></div>`)
+ const form=$('intake')
+ function sync(){
+ let data=Object.fromEntries(new FormData(form))
+ for(let [k] of a.fields){
+ const hide=(id==='leave'&&k==='paper'&&data.type!=='病假')
+ form.elements[k].disabled=hide;$('line-'+k).style.display=hide?'none':'block'
+ }}
+ form.onchange=sync;sync()
+ const prepare=()=>{sync();if(form.reportValidity())result(id,fromQ,Object.fromEntries(new FormData(form)))}
+ $('prepare').onclick=prepare
+ form.onsubmit=e=>{e.preventDefault();prepare()}
+ form.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&e.target.tagName==='INPUT'){e.preventDefault();prepare()}}
+}
+function result(id,fromQ,v){
+ const a=byId[id],r=inspect(id,v),title={ok:'所列条件已核对',ask:'需要人工确认',fix:'还有条件未满足',missing:'信息有缺失'}
+ page('hall',`<button id="edit" class="back noprint">${icon('left',18)} 修改信息</button>
+ <div class="pair bar"><h1>${a.name}准备清单</h1><button class="primary noprint" onclick="print()">打印 / 存为 PDF</button></div>
+ <p class="sub bar">${a.scope}　 /　${new Date().toLocaleDateString('zh-CN')}　 /　自查结果不代表审批结论</p>
+ <div class="split"><section><div class="box"><h2 class="${r.state}">${title[r.state]}</h2>
+ ${r.checks.map(c=>`<div class="check"><b class="${c.state}">${{ok:'已核对',ask:'待确认',fix:'待补齐'}[c.state]}</b> ${c.label}</div>`).join('')}
+ ${source(a)}<button class="link noprint" onclick="ask('${a.name}怎么办')">回到问答查依据 →</button></div>
+ <div class="box"><div class="pair"><h2>准备事项</h2><b class="tag" id="progress">0 / ${r.items.length}</b></div>
+ ${r.items.map(t=>`<label class="todo"><input type="checkbox" onchange="countTasks()">${t}</label>`).join('')}</div></section>
+ <div class="box"><h2>下一步怎么做</h2><ol>${a.steps.map(s=>'<li>'+s+'</li>').join('')}</ol><div class="callout">${a.answer}</div><button class="outline noprint" onclick="hall()">查看其他事项</button></div></div>`)
+ $('edit').onclick=()=>openForm(id,fromQ,v)
+}
+function countTasks(){$('progress').textContent=document.querySelectorAll('.todo :checked').length+' / '+document.querySelectorAll('.todo').length}
+function about(){
+ $('modal').innerHTML='<h2>常启的资料与运行方式</h2><p>本地使用例句分类与 BM25 检索，将提问关联到办事指引或章程条文。学生可编辑预填信息，规则只作准备提示。</p><p>本版本只在本机处理问题和表单，步骤提示来自收录的办事指引。</p><p class="sub">常州工学院参赛团队。非校方官方平台。历史文件仅供演示，外部来源需联网查看。</p><button class="primary" onclick="$(\'modal\').close()">知道了</button>'
+ $('modal').showModal()
+}
+home()
+</script></body></html>
+
+<!--
+The MIT License (MIT)
+Copyright (c) 2024-2025 Zhan Xu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+-->

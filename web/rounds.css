@@ -1,0 +1,29 @@
+.flight{background:linear-gradient(107deg,#004d48,#007469);position:relative;color:white;padding:25px 34px;border-radius:22px;overflow:hidden}
+.flight>div{position:relative;z-index:1}.flight h1{margin-top:6px}.flight p{margin:4px 0 0;color:#d9f4e9}.overline{letter-spacing:2px;color:#ffdb98;font-weight:600;font-size:13px}
+.routeart{position:absolute;right:2%;top:0;height:100%;max-width:42%}
+.plan-tools,.plan-tools>div,.plan-tools button,.more-help{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.plan-tools{margin:18px 2px;color:#566962;justify-content:space-between;font-size:14px}
+.plan-tools button{gap:5px;font-weight:600;color:#00685e}.plan-tools button:first-child{background:#e0efe9;padding:7px 12px;border-radius:9px}
+.plan-grid{display:grid;grid-template-columns:37% 1fr;gap:22px;align-items:start}.plan-form.box,.plan-list.box{padding:22px 24px}
+.plan-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:15px 0}
+.plan-fields label{font-size:13px;font-weight:600;min-width:0}
+.plan-fields input,.plan-fields select{display:block;color:#1e3736;background:#f9fbfa;border:1px solid #cddcd7;padding:7px 9px;border-radius:8px;font-size:15px;font-weight:500;width:100%;min-width:0;min-height:39px;margin-top:4px}
+.plan-fields input:disabled{background:#edf0ef;color:#657874}
+.plan-fields input:focus,.plan-fields select:focus,.round:focus-visible{outline:2px solid #008176;outline-offset:1px}
+.dates,.campus-info{padding-top:15px;border-top:1px solid #e1eae6}.dates input{font-size:14px}.campus-info{grid-template-columns:1fr}.plan-form small{display:block}
+.decision{padding:0 0 14px}.decision p{margin:2px 0}.decision h2{color:#005d55;font-size:24px}
+.rounds{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.round{display:block;text-align:left;border:1px solid #cfdfda;border-radius:16px;background:white;padding:16px 20px;color:#1c3937}
+.round .pair{gap:3px}.round b{font-size:16px}.round.chosen{background:#eefaf5;border-color:#00766a;box-shadow:inset 0 0 0 1px #00766a}
+.metric{font-size:31px;line-height:1.3;display:block;margin:10px 0 6px;font-variant-numeric:tabular-nums;font-weight:700}
+.metric small{font-weight:400}.flag{font-size:12px;background:#fbeedc;color:#934b0c;padding:3px 9px;border-radius:6px}.flag.good{background:#cfeee1;color:#005747}
+.meter{height:6px;display:block;position:relative;background:#dce7e2;border-radius:6px;margin-bottom:15px}
+.meter i{display:block;height:100%;background:#008879;border-radius:6px}.meter em{height:14px;width:3px;position:absolute;top:-4px;background:#a95c12}
+.date-row{display:flex;align-items:center;justify-content:space-between;font-weight:600}.date-row small{display:block;font-size:12px;font-weight:400}
+.info{font-size:13px;color:#465f58;margin-top:10px;display:block;min-height:42px}
+.plan-list .todo{padding:8px 0}.plan-list details{margin:10px 0 16px}.plan-list summary{font-size:14px}.plan-list h2,.plan-form h2{font-size:20px}
+.more-help{justify-content:center;margin:10px 0;color:#23554c}.more-help button{color:#00685e}
+#course-msg:not(:empty){padding:10px;color:#943c08;background:#fff3df;border-radius:8px;margin-bottom:14px}
+.stress{border-radius:10px;background:#edf5f2;padding:10px 13px;font-size:14px}.stress b{color:#00685e}.stress input{display:block;width:100%;accent-color:#00756b;margin:8px 0 1px}
+@media(max-width:960px){.plan-grid{grid-template-columns:1fr}.campus-info{grid-template-columns:1fr 1fr}.flight p{max-width:65%}.rounds .info{min-height:0}.top nav{gap:15px}}
+@media(max-width:620px){.flight{padding:22px}.flight h1{font-size:24px}.flight p{font-size:14px;max-width:100%}.routeart{opacity:.2}.plan-tools,.plan-tools>div{font-size:12px;gap:9px}.plan-grid{gap:0}.plan-form.box,.plan-list.box{padding:16px}.campus-info{grid-template-columns:1fr}.rounds{gap:8px}.round{padding:12px 9px}.round .pair{align-items:start;flex-direction:column}.metric{font-size:25px}.metric small{display:block;font-size:12px}.date-row{font-size:12px}.date-row small{font-size:11px}.top nav{gap:4px;font-size:14px}.decision h2{font-size:21px}.dates input{padding:5px 2px;font-size:13px}.choices{gap:9px}.plan-list h2{font-size:17px}}
+@media print{.plan-grid{display:block}.plan-form,.flight,.more-help,.round:not(.chosen){display:none}.rounds{display:block}.round.chosen{display:block;width:100%;padding:6px}.plan-list,.round{break-inside:avoid}.plan-list .todo{padding:5px 0}.choices,.plan-tools{display:none}}

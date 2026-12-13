@@ -1,7 +1,18 @@
-# 常启 · 校园办事助手
+# 常启 · 考研与留学申请推演
 
-面向常州工学院学生的校园政策问答与材料预检原型。浏览器在本机检索资料、预填条件、生成可勾选的准备清单。应用不向学校提交申请，不接入收费 API。点击来源链接会访问学校网站。
+面向常州工学院学生。打开 index.html，从「升学选校」选择地区、专业兴趣和本科背景。地区用于筛选，方向相关、背景相符的项目优先展示，背景需复核的项目排后。已过日期保留供下一届参考。排序不预测录取率。
 
+## 从选校到办证
+
+1. 在「申请推演」选定满分制，手填成绩或导入 [示例课程](data/示例课程.json)。留学无忧的 GPA 管理页新增「导出至常启」，只传递学分和绩点。请自行确认重修、免修和成绩口径。单文件可独立运行。
+2. 设置待出分学分、预计日期与办证预留。到「升学选校」查看各项目的时间余量。曼大有至少两轮未过期时，可直接带入最近两轮。UCL 按签证情况分流。国内统考与推免分别查阅通知。
+3. 拖动出分延迟滑块，观察哪一批能使用新成绩。目标 GPA 是个人假设，不能直接替代学校的百分制、学位等级或语言要求。选定批次后核对校内证明、准备清单并导出日历。关闭页面前请保存所需结果。
+
+## 资料与复用边界
+
+2027 入学资料于 2026-12-13 整理。国内参考[研招公告](https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html)、[常州大学](https://gs.cczu.edu.cn/2026/1007/c1798a422809/page.htm)、[南京审计大学](https://gs.nau.edu.cn/2026/0920/c4397a161925/page.htm)、[上海师范大学](https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=121085410)。境外参考[曼大](https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/)、[UCL](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc)、[新国大](https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/)、[港科大](https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt)。静态数据见 web/programs.js，申请前复查原文。页面本地计算，打开外链会访问相应网站。
+
+沿用常启的校园政策检索与证明预检、留学无忧的课程管理。新增跨项目课程交换、带来源的选校排序、截止日与成绩可用性推演、反算目标、延迟情景和办证联动。参赛时请披露既有成果并核对赛事复用规则。下文云端记录对应早期版本，未覆盖本次新增功能。
 ## 运行
 
 下载项目后用浏览器打开 index.html 即可。Mac 可在项目目录执行 `open index.html`。不需要安装依赖。

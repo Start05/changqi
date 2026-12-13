@@ -385,6 +385,8 @@
                     </div>
 
                     <div class="flex flex-wrap items-center gap-2">
+                      <Button label="导出至常启" icon="pi pi-download" outlined :disabled="!totalCourses"
+                        title="仅导出每门课的学分和绩点，保存后在常启申请推演中导入" @click="exportChangqi" />
                       <Button label="新增学期" icon="pi pi-plus" outlined @click="editSemester()" />
                       <template v-if="selectedSemester">
                         <Button label="修改学期" text @click="editSemester(selectedSemester)" />
@@ -1073,6 +1075,22 @@ const targetAvgScore = ref(90)
 const loading = ref(false)
 const loadError = ref('')
 const saving = ref(false)
+
+function exportChangqi() {
+  const courses = semesterOptions.value.flatMap((semester) =>
+    semester.courses.map(({ credits, gpa }) => ({ credits, gpa })),
+  )
+  if (!courses.length) return
+  const file = new Blob([JSON.stringify({ format: 'changqi.courses.v1', courses })], {
+    type: 'application/json',
+  })
+  const url = URL.createObjectURL(file)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'changqi-courses.json'
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(url), 1000)
+}
 
 async function loadGpa(selectId = selectedSemester.value?.id) {
   const data = await getData<{ gpa: number; averageScore: number; courseCount: number; semesters: Semester[] }>('/gpa/')

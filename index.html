@@ -1,19 +1,61 @@
 <!doctype html>
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
-<title>常启 · 校园办事助手</title>
+<title>常启 · 交换与升学申请推演</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#172f33;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0}button:hover,a:hover{color:#008071}button:active{transform:translateY(1px)}a,.link{color:#00685e;font-weight:600;text-decoration:none}a:hover,.link:hover{text-decoration:underline}svg{vertical-align:middle;flex-shrink:0}h1,h2,h3,p{margin:0}h1{font-size:34px;line-height:1.36;letter-spacing:-.6px}h2{font-size:22px;line-height:1.5}h3{font-size:17px}p{margin:9px 0;line-height:1.8}small,.sub,footer{color:#637676;font-size:13px}.wrap{width:min(1120px,91%);margin:auto}header{background:#fff;border-bottom:1px solid #dfe6e2}.top,nav,#logo,.row,.pair,.primary,.outline,.back,.tile,.tag,.search,.icon,.links{display:flex;align-items:center}.top{height:74px;gap:64px}#logo{font-size:24px;font-weight:800;gap:9px}#logo svg{width:39px}nav{height:100%;gap:36px}nav button{height:100%;border-bottom:3px solid transparent;color:#596968;padding:4px 2px 0}nav .active{border-color:#057468;color:#00685e;font-weight:700}#mode{margin-left:auto;font-size:13px;color:#486260}#mode:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#0c937c;margin-right:9px;box-shadow:0 0 0 4px #e5f4ec}main.wrap{min-height:67vh;padding:30px 0 42px}.hero{position:relative;isolation:isolate;background:linear-gradient(105deg,#dbeee8,#e1f1e9 46%,#cde8e5);border-radius:24px;overflow:hidden;padding:44px 4.3% 42px}.campus{position:absolute;z-index:-1;bottom:0;right:0;width:54%;height:auto}.hero h1{font-size:clamp(30px,3vw,42px);margin:9px 0 24px;letter-spacing:-1.5px}.eyebrow{font-size:13px;letter-spacing:2px;color:#17685f;font-weight:650}.search{border-radius:14px;background:white;box-shadow:0 5px 15px #123d3510;border:1px solid #d6e4df;padding:7px 8px 7px 18px;gap:11px;max-width:670px}.hero .search{width:60%}.search:focus-within{outline:2px solid #589e91}.search input{min-width:0;flex:1;height:42px;padding:0;border:none;background:transparent;outline:none;font-size:16px}input::placeholder{color:#82918d}.primary,.outline{justify-content:center;gap:8px;border-radius:10px;min-height:42px;padding:9px 18px;font-weight:600;white-space:nowrap}.primary{color:white;background:#00685e}.primary:hover{background:#00564c;color:white}.outline{background:#fff;border:1px solid #bed4cd;color:#14695f}.links{gap:18px;margin-top:17px;font-size:13px;color:#345b55;flex-wrap:wrap}.links button{border-bottom:1px solid #82aca4}.pair{justify-content:space-between;gap:16px}.row{gap:12px;flex-wrap:wrap}.section{margin:30px 0 16px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile,.box,.inline{background:white;border:1px solid #dfe7e3;border-radius:16px}.tile{text-align:left;padding:23px 18px;gap:14px;transition:box-shadow .18s,border-color .18s}.tile:hover,.inline:hover{border-color:#76b2a5;box-shadow:0 4px 14px #1841390a}.tile small{display:block;margin-top:3px;font-size:13px}.tile>svg{margin-left:auto;color:#809490}.icon{width:46px;height:46px;background:#e2f3ec;color:#057461;justify-content:center;border-radius:14px;flex:none}.tile:nth-child(3n+2) .icon{background:#e8effb;color:#4268a7}.tile:nth-child(3n) .icon{background:#fcf0dd;color:#af6824}.inline{display:flex;width:100%;text-align:left;padding:17px 22px;align-items:center;gap:18px}.inline span{color:#24685f;font-size:14px;font-weight:600}.inline>svg{margin-left:auto}.box{padding:26px 30px;margin-bottom:16px}.split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px;align-items:start}.back{color:#476965;font-size:14px;margin-bottom:18px;gap:6px}.tag{display:inline-flex;background:#e7f4ee;color:#0b6b5e;font-size:13px;border-radius:7px;padding:4px 10px;gap:6px}h1+.sub,h2+.sub{margin-top:6px}.space{margin:20px 0}.callout{padding:15px 18px;background:#f1f7f4;border-left:3px solid #2a8875;border-radius:4px;font-size:14px;margin:18px 0;line-height:1.8}.field{display:block;margin:17px 0;font-weight:550;font-size:14px}.field input,.field select,#filter{appearance:auto;display:block;width:100%;margin-top:7px;border:1px solid #cbdad5;border-radius:9px;padding:11px 12px;background:#fff;font-weight:400;font-size:16px;height:47px}.field em{font-size:12px;font-style:normal;color:#097869;margin-left:12px}.check{padding:12px 0;display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #edf1ef}.check b{white-space:nowrap;font-size:13px}.ok{color:#056954}.ask{color:#965800}.fix,.missing{color:#b04429}.todo{display:block;padding:9px 0}.todo input{width:17px;height:17px;margin-right:12px;vertical-align:middle;accent-color:#087466}.todo:has(:checked){color:#63857c;text-decoration:line-through}ol{padding-left:23px;margin-bottom:3px}li{padding:4px 0 6px 4px}li::marker{color:#0d796d;font-weight:bold}summary{cursor:pointer;color:#106959}details{padding:14px 0;border-bottom:1px solid #e6edeb;overflow-wrap:anywhere}.answer{font-size:17px;line-height:1.95;max-width:820px}.source{margin:17px 0;font-size:14px;overflow-wrap:anywhere}.quiet{color:#5a7470;font-size:14px}.question{margin:22px 0}.question form{max-width:none}.bar{margin-bottom:22px}.box h2+.source{margin-top:10px}.consent{font-size:13px;margin:8px 0 0;color:#566b68}.wide{width:100%}dialog{color:inherit;border:none;padding:30px;width:min(480px,90%);border-radius:20px}dialog::backdrop{background:#132e325e}footer.wrap{border-top:1px solid #dce6e1;padding:18px 0 30px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.printonly{display:none}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.top{gap:30px}.hero .search{width:74%}.hero{padding:32px}.campus{width:46%}.links{gap:12px}.split{grid-template-columns:1fr}.box{padding:22px}.tile{padding:18px 15px}}
 @media(max-width:700px){.wrap{width:92%}.top{height:auto;flex-wrap:wrap;gap:6px;padding-top:12px}#logo{font-size:21px}#logo svg{width:33px}nav{order:3;width:100%;justify-content:space-around;height:44px;gap:0}.hero{padding:23px 18px 102px;border-radius:17px}.hero h1{font-size:26px;margin:8px 0 17px}.eyebrow{font-size:11px}.hero .search{width:100%}.campus{width:70%;max-width:325px;bottom:-12px}.links{font-size:12px;gap:9px;margin-top:12px;max-width:74%}.links span,.search>svg{display:none}.search{padding:6px 6px 6px 10px;gap:3px}.search input{font-size:15px;min-height:34px}.primary,.outline{padding:8px 13px;font-size:14px}.grid{grid-template-columns:1fr;gap:10px}.tile{padding:13px 16px}.tile h3{font-size:16px}.tile small{margin-top:0}h1{font-size:25px}h2{font-size:19px}main.wrap{padding:17px 0 25px}.box{padding:18px}.inline{gap:9px;padding:12px}.inline span{white-space:nowrap}.answer{font-size:16px}.section{margin-top:21px}}
 @media print{header,.noprint,button,.back,.question,dialog{display:none!important}.printonly{display:block}.wrap{width:100%}.split{display:block}.box{border:none;padding:0 0 8px;margin-bottom:10px}body{font-size:12px;background:white}main.wrap{padding:0}.todo,.check,li{padding:4px 0}.callout,.source,.space{margin:8px 0}.todo{text-decoration:none}footer{font-size:10px}.source a::after{content:" " attr(href);font-size:9px}h2{font-size:16px}}
 
 .choices{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.choices button{margin:0}.callout strong{color:#075d55}
+
+.flight{background:linear-gradient(107deg,#004d48,#007469);position:relative;color:white;padding:25px 34px;border-radius:22px;overflow:hidden}
+.flight>div{position:relative;z-index:1}.flight h1{margin-top:6px}.flight p{margin:4px 0 0;color:#d9f4e9}.overline{letter-spacing:2px;color:#ffdb98;font-weight:600;font-size:13px}
+.routeart{position:absolute;right:2%;top:0;height:100%;max-width:42%}
+.plan-tools,.plan-tools>div,.plan-tools button,.more-help{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.plan-tools{margin:18px 2px;color:#566962;justify-content:space-between;font-size:14px}
+.plan-tools button{gap:5px;font-weight:600;color:#00685e}.plan-tools button:first-child{background:#e0efe9;padding:7px 12px;border-radius:9px}
+.plan-grid{display:grid;grid-template-columns:37% 1fr;gap:22px;align-items:start}.plan-form.box,.plan-list.box{padding:22px 24px}
+.plan-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:15px 0}
+.plan-fields label{font-size:13px;font-weight:600;min-width:0}
+.plan-fields input,.plan-fields select{display:block;color:#1e3736;background:#f9fbfa;border:1px solid #cddcd7;padding:7px 9px;border-radius:8px;font-size:15px;font-weight:500;width:100%;min-width:0;min-height:39px;margin-top:4px}
+.plan-fields input:disabled{background:#edf0ef;color:#657874}
+.plan-fields input:focus,.plan-fields select:focus,.round:focus-visible{outline:2px solid #008176;outline-offset:1px}
+.dates,.campus-info{padding-top:15px;border-top:1px solid #e1eae6}.dates input{font-size:14px}.campus-info{grid-template-columns:1fr}.plan-form small{display:block}
+.decision{padding:0 0 14px}.decision p{margin:2px 0}.decision h2{color:#005d55;font-size:24px}
+.rounds{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.round{display:block;text-align:left;border:1px solid #cfdfda;border-radius:16px;background:white;padding:16px 20px;color:#1c3937}
+.round .pair{gap:3px}.round b{font-size:16px}.round.chosen{background:#eefaf5;border-color:#00766a;box-shadow:inset 0 0 0 1px #00766a}
+.metric{font-size:31px;line-height:1.3;display:block;margin:10px 0 6px;font-variant-numeric:tabular-nums;font-weight:700}
+.metric small{font-weight:400}.flag{font-size:12px;background:#fbeedc;color:#934b0c;padding:3px 9px;border-radius:6px}.flag.good{background:#cfeee1;color:#005747}
+.meter{height:6px;display:block;position:relative;background:#dce7e2;border-radius:6px;margin-bottom:15px}
+.meter i{display:block;height:100%;background:#008879;border-radius:6px}.meter em{height:14px;width:3px;position:absolute;top:-4px;background:#a95c12}
+.date-row{display:flex;align-items:center;justify-content:space-between;font-weight:600}.date-row small{display:block;font-size:12px;font-weight:400}
+.info{font-size:13px;color:#465f58;margin-top:10px;display:block;min-height:42px}
+.plan-list .todo{padding:8px 0}.plan-list details{margin:10px 0 16px}.plan-list summary{font-size:14px}.plan-list h2,.plan-form h2{font-size:20px}
+.more-help{justify-content:center;margin:10px 0;color:#23554c}.more-help button{color:#00685e}
+#course-msg:not(:empty){padding:10px;color:#943c08;background:#fff3df;border-radius:8px;margin-bottom:14px}
+.stress{border-radius:10px;background:#edf5f2;padding:10px 13px;font-size:14px}.stress b{color:#00685e}.stress input{display:block;width:100%;accent-color:#00756b;margin:8px 0 1px}
+@media(max-width:960px){.plan-grid{grid-template-columns:1fr}.campus-info{grid-template-columns:1fr 1fr}.flight p{max-width:65%}.rounds .info{min-height:0}.top nav{gap:15px}}
+@media(max-width:620px){.flight{padding:22px}.flight h1{font-size:24px}.flight p{font-size:14px;max-width:100%}.routeart{opacity:.2}.plan-tools,.plan-tools>div{font-size:12px;gap:9px}.plan-grid{gap:0}.plan-form.box,.plan-list.box{padding:16px}.campus-info{grid-template-columns:1fr}.rounds{gap:8px}.round{padding:12px 9px}.round .pair{align-items:start;flex-direction:column}.metric{font-size:25px}.metric small{display:block;font-size:12px}.date-row{font-size:12px}.date-row small{font-size:11px}.top nav{gap:4px;font-size:14px}.decision h2{font-size:21px}.dates input{padding:5px 2px;font-size:13px}.choices{gap:9px}.plan-list h2{font-size:17px}}
+@media print{.plan-grid{display:block}.plan-form,.flight,.more-help,.round:not(.chosen){display:none}.rounds{display:block}.round.chosen{display:block;width:100%;padding:6px}.plan-list,.round{break-inside:avoid}.plan-list .todo{padding:5px 0}.choices,.plan-tools{display:none}}
+
+.school-filters,#program-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.school-filters{grid-template-columns:repeat(4,minmax(0,1fr));padding:20px}
+.school-filters label{font-weight:600;font-size:14px}
+.school-filters select{display:block;margin-top:6px;width:100%;border:1px solid #ccdcd8;background:white;padding:10px;border-radius:9px;color:#193e3a;font:inherit}
+.program{padding:24px;display:flex;flex-direction:column;align-items:stretch;overflow-wrap:anywhere}
+.program h2{margin:12px 0 4px}.program strong,.margin-note,.program a,.advice a{color:#00685e}
+.program p,.advice p{line-height:1.7;margin:8px 0;font-size:15px}
+.program p+p{margin:0 0 18px}.timeline{margin:auto 0 14px;padding:14px;background:#eff7f5;border-radius:10px;line-height:1.8;font-size:14px;font-variant-numeric:tabular-nums}
+.margin-note{font-weight:650;margin-top:5px}.timeline button{margin-top:10px}.timeline .past{color:#657572}
+@media(max-width:950px){.top{gap:20px}.top nav{gap:15px}.school-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#program-results{grid-template-columns:1fr}.top nav{gap:2px;justify-content:space-between;width:100%}.top nav button{font-size:12px;padding-inline:0}.school-filters{gap:10px;padding:12px}.program{padding:18px}}
 </style>
-<body><header><div class="wrap top"><button id="logo" onclick="home()"><svg viewBox="0 0 44 44"><path fill="#00685e" d="M4 13Q4 4 14 4H30Q40 4 40 14V27Q40 36 31 36H20L10 42V35Q4 34 4 27Z"/><path d="M11 26L19 14L25 24L29 18L34 26" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/><circle cx="29" cy="12" r="3.5" fill="#ffbf65"/></svg>常启</button>
-<nav><button id="home" onclick="home()">校园问答</button><button id="hall" onclick="hall()">办事大厅</button><button id="lib" onclick="library()">政策库</button></nav>
+<body><header><div class="wrap top"><button id="logo" onclick="planner()"><svg viewBox="0 0 44 44"><path fill="#00685e" d="M4 13Q4 4 14 4H30Q40 4 40 14V27Q40 36 31 36H20L10 42V35Q4 34 4 27Z"/><path d="M11 26L19 14L25 24L29 18L34 26" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/><circle cx="29" cy="12" r="3.5" fill="#ffbf65"/></svg>常启</button>
+<nav><button id="plan" onclick="planner()">申请推演</button><button id="schools" onclick="schools()">升学选校</button><button id="home" onclick="home()">校园问答</button><button id="hall" onclick="hall()">办事大厅</button><button id="lib" onclick="library()">政策库</button></nav>
 <button id="mode" onclick="about()">本地计算</button></div></header>
 <main id="app" class="wrap" aria-live="polite"></main>
-<footer class="wrap">常启　/　常州工学院校园服务原型<span>仅供办事准备参考，实际办理以最新通知与受理单位审核为准。</span></footer>
+<footer class="wrap">常启　/　常州工学院校园与升学服务原型<span>仅供办事准备参考，实际办理以最新通知与受理单位审核为准。</span></footer>
 <dialog id="modal"></dialog>
 <script>const charter={
   "第二条": "学校名称为常州工学院，英文名 Changzhou Institute of Technology，简称 CIT。",
@@ -238,6 +280,99 @@ function focusStep(id,text){
  return {index:map[id][k],label:['材料提示','办理提示','先看这一步'][k]}
 }
 
+// The two plans share a GPA scale. Dates are calendar days, not school working days.
+const DAY_MS=86400000
+function dayNumber(s){
+ if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))throw Error('请补全日期')
+ const ms=Date.parse(s+'T00:00:00Z')
+ if(!Number.isFinite(ms)||new Date(ms).toISOString().slice(0,10)!==s||s<'1900-01-01'||s>'9998-12-31')throw Error('请核对日期')
+ return ms/DAY_MS
+}
+const isoDay=n=>new Date(n*DAY_MS).toISOString().slice(0,10)
+function todayText(){
+ const d=new Date()
+ return isoDay(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/DAY_MS)
+}
+function decimal(raw,max,label,min=0){
+ if(!['string','number'].includes(typeof raw)||!/^\d+(\.\d{1,2})?$/.test(String(raw))||+raw>max||+raw<min)throw Error('请核对'+label+'（'+min+' 至 '+max+'，最多两位小数）')
+ return Math.round(Number(raw)*100)
+}
+function courseSummary(file,scale){
+ if(file?.format!=='changqi.courses.v1'||!Array.isArray(file.courses)||!file.courses.length||file.courses.length>500)throw Error('请选择留学无忧导出的课程文件（1 至 500 门）')
+ let credits=0,points=0
+ for(const c of file.courses){
+  const count=decimal(c?.credits,100,'课程学分',0.01)
+  credits+=count;points+=count*decimal(c?.gpa,scale,'课程绩点')
+ }
+ if(credits>100000)throw Error('总学分超出范围')
+ return {credits:credits/100,current:(Math.round(points/credits)/100).toFixed(2),points,count:file.courses.length}
+}
+function planRounds(v,today=todayText()){
+ const now=dayNumber(today),max=Number(v.scale)
+ if(![4,5].includes(max))throw Error('请选择同一绩点满分制')
+ const done=decimal(v.credits,1000,'已计入学分',0.01),pending=decimal(v.pending,200,'待出分学分')
+ const past=decimal(v.current,max,'当前绩点'),goal=decimal(v.target,max,'目标绩点')
+ const expect=pending?decimal(v.expected,max,'预估绩点'):0
+ const weighted=v.imported?.points??done*past
+ if(v.imported&&(!Number.isSafeInteger(weighted)||weighted<0||weighted>done*max*100||Math.round(weighted/done)!==past||v.imported.credits!==done/100))throw Error('请重新导入成绩')
+ const need=pending?Math.max(0,Math.ceil((goal*(done+pending)-weighted)/pending))/100:null
+ const delay=Number(v.delay??0)
+ if(!Number.isInteger(delay)||delay<0||delay>30)throw Error('请核对延后天数')
+ const available=pending?dayNumber(v.release)+delay:now
+ if(!/^\d+$/.test(String(v.days))||+v.days>180)throw Error('办理预留请填 0 至 180 个整日')
+ const a=dayNumber(v.first),b=dayNumber(v.second)
+ if(b<=a)throw Error('第二批截止日应晚于第一批')
+ const office=inspect('cert',{level:v.level,kind:v.kind})
+ if(office.state==='missing')throw Error('请确认学院和材料要求')
+ const rows=[a,b].map((end,i)=>{
+  const start=end-Number(v.days),expired=now>end,late=now>start
+  const included=pending>0&&available<=start
+  const num=weighted+(included?pending*expect:0),den=done+(included?pending:0)
+  const gap=num-goal*den,pass=gap>=0
+  const reason=expired?'已截止':late?'预留不足':!pass?'绩点不足':included?'预计达标':'当前达标'
+  return {i,end,start,expired,late,included,pass,reason,viable:!late&&pass,gpa:num/den/100,lead:start-now,slack:start-available}
+ })
+ return {now,rows,need,office,available,goal:goal/100,recommend:rows.findIndex(r=>r.viable)}
+}
+function planCalendar(row){
+ const events=[[row.start,'核对成绩单与在读证明'],[row.end,'核对项目申请截止时间']]
+ const stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Changqi//Planner//ZH']
+ events.forEach(([d,title],n)=>lines.push('BEGIN:VEVENT','UID:cq-'+row.i+'-'+d+'-'+n+'@changqi.invalid','DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+isoDay(d).replaceAll('-',''),'DTEND;VALUE=DATE:'+isoDay(d+1).replaceAll('-',''),'SUMMARY:常启 · 第'+(row.i+1)+'批 · '+title,'END:VEVENT'))
+ return lines.concat('END:VCALENDAR','').join('\r\n')
+}
+
+// 招生简章快照。日期仅作自然日推演，签证分支不参与轮次比较。
+const examNotice='https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html'
+const programs=[
+ {school:'常州大学',area:'国内统考',name:'085404 计算机技术',tags:['计算机'],rule:'全日制专硕，不分方向。复试考程序设计与 C 语言。',tip:'希望在常州读研，可按复试科目安排 C 语言上机练习。',url:'https://gs.cczu.edu.cn/2026/1007/c1798a422809/page.htm'},
+ {school:'南京审计大学',area:'国内统考',name:'085404 计算机技术',tags:['数据分析','计算机'],rule:'计算机学院全日制，含大数据审计技术、数据挖掘技术等方向。复试笔试为 C 程序设计。',tip:'想把数据分析用于审计，可准备一个可解释的数据异常分析案例。',url:'https://gs.nau.edu.cn/2026/0920/c4397a161925/page.htm'},
+ {school:'上海师范大学',area:'国内统考',name:'085410 人工智能',tags:['人工智能','计算机'],rule:'信息与机电工程学院，全日制专硕。复试涉及外语听说、科研能力及机器学习与模式识别等。',tip:'用英语介绍一次模型实验，解释数据划分、评价指标和错误案例。',url:'https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=121085410'},
+ {school:'曼彻斯特大学',area:'英国',name:'MSc Advanced Computer Science',tags:['计算机'],background:['计算机或 IT'],rule:'通常要求计算机学位且计算机内容至少占 50%。中国申请人须核对院校条件、四年制学位及 85% 或一等学位等值要求。雅思总分 7，单项至少 6.5。',tip:'按学分整理计算机课程，附课程描述。最后一轮后仅视余位考虑。',dates:['2026-11-06','2027-01-01','2027-02-26','2027-05-21'],url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/'},
+ {school:'伦敦大学学院',area:'英国',name:'Computer Science MSc',tags:['计算机','跨专业'],background:['数学相关','其他专业'],rule:'转专业项目，要求非计算机、非 IT 背景，至少英国二等一或同等学历。人工智能、机器学习、软件工程也属排除范围。',tip:'备好相当于英国 A-level 数学水平的证明与分析能力证据。两类截止时间均为英国当地时间。',visa:['2027-03-22','2027-08-27'],url:'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc'},
+ {school:'新加坡国立大学',area:'新加坡',name:'Master of Computing · General Track',tags:['跨专业','计算机'],background:['数学相关','其他专业'],rule:'接受各学科良好荣誉学位或同等学历，适合非计算机背景。核对 GRE 或 GMAT 要求，非英语授课者须提交语言成绩，雅思最低 6。',tip:'2027 年 8 月入学。准备覆盖各学期的认证成绩单，检查考试成绩有效期。',dates:['2027-01-31'],url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/',extra:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/admissions/'},
+ {school:'香港科技大学',area:'中国香港',name:'MSc in Big Data Technology',tags:['数据分析','计算机'],background:['数学相关','计算机或 IT'],rule:'计算机工程、计算机科学、数学或相关学位。其他专业需 IT 和数学相关工作经验。雅思学术类总分 6.5、各项 5.5，豁免条件见官网。',tip:'按非本地全日制申请核对要求，列出数学课和数据项目中的个人贡献。',dates:['2026-12-01','2027-03-01'],url:'https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt'}
+]
+function recommend(f={},today=todayText()){
+ const now=dayNumber(today)
+ return programs.filter(p=>!f.area||p.area===f.area).map(p=>{
+  const interest=f.tag&&p.tags.includes(f.tag)
+  const fit=f.bg&&p.background?p.background.includes(f.bg):null
+  const dates=p.visa?(f.visa?[p.visa[f.visa==='需签证'?0:1]]:[]):p.dates||[]
+  const upcoming=dates.filter(d=>dayNumber(d)>=now)
+  const why=[interest?f.tag+'方向相关':'',fit===true?'背景方向相符':fit===false?'请优先复核专业背景':''].filter(Boolean)
+  const score=(interest?3:0)+(fit===true?1:fit===false?-5:0)
+  return {...p,upcoming,why:why.join(' · ')||p.tags.join(' / '),score}
+ }).sort((a,b)=>b.score-a.score)
+}
+function deadlineMargin(v,end,today=todayText()){
+ const now=dayNumber(today)
+ if(!/^\d+$/.test(v.days)||+v.days>180)throw Error('请填写办证预留')
+ const pending=decimal(v.pending,200,'待出分学分')
+ const start=pending?Math.max(now,dayNumber(v.release)+Number(v.delay||0)):now
+ return dayNumber(end)-start-Number(v.days)
+}
+
 const icons={
 clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 7v5l3 2',
 swap:'M3 7h17l-4-4M21 17H4l4 4M3 7l4 4M21 17l-4-4',
@@ -279,7 +414,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 let question='',answers=[]
 function page(id,body){
 
- for(let n of ['home','hall','lib'])$(n).className=n===id?'active':''
+ for(let n of ['home','hall','lib','plan','schools'])$(n).className=n===id?'active':''
  app.innerHTML=body;window.scrollTo(0,0)
 }
 function box(q=''){
@@ -292,7 +427,7 @@ function home(){
  page('home',`<section class="hero">${campus()}<div class="eyebrow">常州工学院　 /　 校园办事助手</div>
  <h1>有事要办？问问常启</h1>${box()}
  <div class="links"><span>试试问</span>${['理论考试因病想缓考，还没有证明','绩点 3.2 能转专业吗','绩点排在前列有没有奖励'].map(q=>`<button onclick="ask('${q}')">${q}</button>`).join('')}</div></section>
- <div class="section pair"><h2>常用事项</h2><button class="link" onclick="hall()">全部 7 项 ${icon('right',16)}</button></div>
+ <button class="outline space" onclick="planner()">交换申请能赶上哪一批？打开推演 →</button><div class="section pair"><h2>常用事项</h2><button class="link" onclick="hall()">全部 7 项 ${icon('right',16)}</button></div>
  ${cards(list.slice(0,6))}
  <div class="section"><h2>政策问答</h2></div>
  <div class="grid">${['奖学金和助学金有什么区别？','对学校处分不服怎么办？','学生享有哪些权利？'].map(q=>`<button class="inline" onclick="ask('${q}')">${q}${icon('right',16)}</button>`).join('')}</div>`)
@@ -324,6 +459,8 @@ function stepCard(a){
 function ask(q){
  if(!q.trim())return
  question=q.trim()
+ if(/考研|选校|院校推荐|大学推荐|留学建议|留学推荐|推免/.test(question))return schools()
+ if(/(留学|交换生|出国|海外|申请批次|升学).*(赶上|哪一批|规划|绩点|截止|推演|时间|排程)|成绩单.*赶上.*申请/.test(question))return planner()
  const choice=awardChoice(question)
  if(choice==='live'){answers=[];showAnswer();return}
  if(choice)return awardPanel(choice)
@@ -377,8 +514,174 @@ function about(){
  $('modal').innerHTML='<h2>常启的资料与运行方式</h2><p>本地使用例句分类与 BM25 检索，将提问关联到办事指引或章程条文。学生可编辑预填信息，规则只作准备提示。</p><p>本版本只在本机处理问题和表单，步骤提示来自收录的办事指引。</p><p class="sub">常州工学院参赛团队。非校方官方平台。历史文件仅供演示，外部来源需联网查看。</p><button class="primary" onclick="$(\'modal\').close()">知道了</button>'
  $('modal').showModal()
 }
-home()
-</script></body></html>
+
+function examplePlan(){
+ const now=dayNumber(todayText())
+ return {credits:'60',current:'3.30',scale:'4',target:'3.40',pending:'15',expected:'3.90',days:'5',release:isoDay(now+15),first:isoDay(now+17),second:isoDay(now+35),level:'其他学院',kind:'英文材料等其他需求',demo:true}
+}
+let choicePlan=examplePlan(),picked=null,completed=new Set()
+function dateLabel(n){return isoDay(n).slice(5).replace('-',' / ')}
+function planField(key,label,type='number',options=[]){
+ const v=choicePlan[key]
+ const disabled=choicePlan.imported&&['credits','current'].includes(key)||+choicePlan.pending===0&&['expected','release'].includes(key)
+ return `<label>${label}${type==='select'?`<select name="${key}">${options.map(o=>`<option ${o===v?'selected':''}>${o}</option>`).join('')}</select>`:`<input name="${key}" type="${type}" ${type==='number'?'step="'+(key==='days'?1:.01)+'" min="0"':''} value="${esc(v)}" ${disabled?'disabled':''}>`}</label>`
+}
+function delayPlan(el){
+ choicePlan.delay=+el.value;completed.clear();picked=null
+ $('delay-label').textContent=el.value+' 天'
+ $('comparison').innerHTML=renderRounds()
+}
+function planner(){
+ const f=planField, v=choicePlan
+ page('plan',`<div class="flight"><div><div class="overline">常州工学院　 /　 考研、留学与交换</div>
+ <h1>哪一批能用上新成绩？</h1><p>从截止日倒推办证时间，比一比两批申请的成绩和材料。</p></div>
+ <svg class="routeart" viewBox="0 0 385 148" aria-hidden="true">
+ <g fill="none" stroke="#74c7b0" stroke-width="1" opacity=".56"><circle cx="246" cy="131" r="116"/><ellipse cx="246" cy="131" rx="66" ry="116"/><ellipse cx="246" cy="131" rx="112" ry="44"/><path d="M130 131H362M246 15V148M150 66Q240 26 343 66"/></g>
+ <path d="M18 116 Q105 -24 195 76 T340 37" stroke="#fdd488" stroke-width="2.4" fill="none" stroke-dasharray="5 6"/><circle cx="18" cy="116" r="6" fill="#ffce7e"/><path fill="#fff9e9" d="M307 25l61 -14 -32 51 -5 -22z"/><path fill="#ffce7e" d="M331 40l37 -29 -32 37 -11 6z"/></svg>
+ </div><div class="plan-tools noprint"><span id="plan-mode">${planNote()}</span><div><button onclick="schools()">查看考研与留学院校 →</button><button onclick="chooseFile()">${icon('paper',16)} 导入留学无忧课程</button><input id="course-file" type="file" accept=".json" hidden onchange="importCourses(this)"><button onclick="resetPlan(false)">清空重填</button><button onclick="resetPlan(true)">载入示例</button></div></div>
+ <div id="course-msg" role="alert"></div>
+ <div class="plan-grid"><div class="plan-form box" id="plan-form" oninput="editPlan(event.target)">
+ <div class="pair"><h2>成绩与时间</h2><small>同一满分制</small></div>
+ <div class="plan-fields">${f('scale','绩点满分','select',['4','5'])}${f('target','自定目标 GPA')}${f('credits','已计入学分')}${f('current','当前 GPA')}${f('pending','待出分学分')}${f('expected','待出分预估 GPA')}</div>
+ ${v.imported?'<button class="link" onclick="unlinkCourses()">改为手填成绩</button>':''}
+ <div class="plan-fields dates">${f('release','预计出分日','date')}${f('days','办证预留（自然日）')}${f('first','第一批截止','date')}${f('second','第二批截止','date')}</div>
+ <div id="stress" class="stress" ${+v.pending?'':'hidden'}><label for="delay" class="pair">如果出分延后 <b id="delay-label">${v.delay||0} 天</b></label><input id="delay" type="range" min="0" max="30" step="1" value="${v.delay||0}" oninput="event.stopPropagation();delayPlan(this)"></div>
+ <div class="plan-fields campus-info">${f('level','所属学院','select',byId.cert.fields[0].slice(2))}${f('kind','证明需求','select',byId.cert.fields[1].slice(2))}</div>
+ <small>导入前请选择满分制，仅导入已计分课程。使用项目公布的要求和预计日期。预留天数由你填写，含节假日，不代表学校办理承诺。信息仅在本页保留。</small></div>
+ <div id="comparison" aria-live="polite">${renderRounds()}</div></div>
+ <div class="more-help noprint"><b>还有校内手续要办？</b><button onclick="ask('如何开具在读证明')">在读证明</button><button onclick="ask('缓考怎么申请')">缓考申请</button><button onclick="home()">校园问答 →</button></div>`)
+}
+function planNote(){
+ const v=choicePlan
+ if(v.source)return v.source+' · '+(v.demo?'成绩与办理为示例':'请核对参数')+' · GPA 目标为个人假设'
+ return v.demo?'示例数据 · 日期与绩点均为演示值':v.imported?'已导入 '+v.imported.count+' 门课 · 请核实目标和日期':'自定义推演 · 请逐项确认所有输入'
+}
+function resetPlan(demo){
+ if(!choicePlan.demo&&!confirm('替换本页输入和清单进度？'))return
+ choicePlan=examplePlan()
+ if(!demo)Object.assign(choicePlan,{credits:'',current:'',target:'',pending:'0',expected:'',release:'',first:'',second:'',days:'',demo:false})
+ picked=null;completed.clear();planner()
+}
+function unlinkCourses(){delete choicePlan.imported;completed.clear();picked=null;planner()}
+function chooseFile(){$('course-file').click()}
+async function importCourses(input){
+ const file=input.files[0];if(!file)return
+ try{
+  if(file.size>150000)throw Error('文件超过 150 KB，请仅导入课程数据')
+  const summary=courseSummary(JSON.parse(await file.text()),+choicePlan.scale)
+  Object.assign(choicePlan,{credits:String(summary.credits),current:summary.current,imported:summary,demo:false})
+  picked=null;completed.clear();planner()
+ }catch(e){$('course-msg').textContent=e instanceof SyntaxError?'无法读取 JSON 文件，请重新导出。':e.message;input.value=''}
+}
+function editPlan(el){
+ if(!el.name)return
+ const v=choicePlan
+ if(el.name==='scale'&&v.imported){el.value=v.scale;$('course-msg').textContent='请先改为手填成绩，切换满分制后重新导入。';return}
+ if(['first','second'].includes(el.name))delete v.source
+ v[el.name]=el.value;v.demo=false;picked=null;completed.clear()
+ $('stress').hidden=+v.pending===0
+ if(el.name==='pending'||el.name==='release'){v.delay=0;$('delay').value=0;$('delay-label').textContent='0 天'}
+ for(const n of ['release','expected'])$('plan-form').querySelector('[name="'+n+'"]').disabled=+v.pending===0
+ $('course-msg').textContent='';$('plan-mode').textContent=planNote();$('comparison').innerHTML=renderRounds()
+}
+function roundInfo(r,p){
+ if(r.expired)return '申请已截止，请核对下一批通知。'
+ if(r.late)return '按当前预留时间，已少 '+(-r.lead)+' 天。'
+ if(p.need===null)return '没有待出分课程，按当前成绩核算。'
+ return r.included?'可计入新成绩，出分后留有 '+r.slack+' 天余量。':'出分比最晚启动日晚 '+(-r.slack)+' 天，仅计现有成绩。'
+}
+function planItems(p,r){
+ return ['确认项目接受的成绩单版本、绩点口径和截止时区',...(+choicePlan.pending?[r.included?'出分后核对更新的成绩单':'向接收方确认能否后补成绩']:[]),
+ ...p.office.items, ...p.office.checks.map(c=>c.label),'按接收方要求提交并保存回执']
+}
+function changeRound(i){picked=i;$('comparison').innerHTML=renderRounds()}
+function checkPlan(el){
+ if(el.checked)completed.add(el.value);else completed.delete(el.value)
+ $('count-plan').textContent=document.querySelectorAll('.plan-list input:checked').length+' / '+document.querySelectorAll('.plan-list input').length
+}
+function saveDates(){
+ const p=planRounds(choicePlan),r=p.rows[picked??(p.recommend===-1?1:p.recommend)]
+ if(r.late)return
+ const u=URL.createObjectURL(new Blob([planCalendar(r)],{type:'text/calendar;charset=utf-8'}))
+ const link=document.createElement('a');link.href=u;link.download='常启-第'+(r.i+1)+'批.ics';link.click();setTimeout(()=>URL.revokeObjectURL(u),1000)
+}
+function renderRounds(){
+ let p
+ try{p=planRounds(choicePlan)}catch(e){return `<section class="box prompt"><h2>完善推演条件</h2><p>${esc(e.message)}</p>填写两批日期和成绩后，将自动比较可用的成绩单。没有待出分课程时填 0。</section>`}
+ const v=choicePlan,i=picked??(p.recommend===-1?1:p.recommend),r=p.rows[i],items=planItems(p,r)
+ const name=['第一批','第二批']
+ const stamp=p.need===null?'不计待出分课程':'按 '+isoDay(p.available)+' 出分'
+ const last=p.rows[1].slack
+ const tip=p.need===null||p.rows[1].late?'':last<0?'第二批也赶不上新成绩，请核实是否允许后补。':'再延后 '+(last+1)+' 天，第二批将无法计入新成绩。'
+ const requirement=p.need===null?'仅使用已计入学分。':p.need>+v.scale?'即使待出分课程全部满分，也无法达到目标。':'新成绩计入时，待出分课程加权 GPA 至少需 '+p.need.toFixed(2)+'。'
+ return `<section class="plan-out"><div class="decision"><h2>${p.recommend===-1?'两批均有缺口，先核对条件':'优先准备'+name[p.recommend]}</h2>
+ <p>${requirement}${p.office.state==='ask'?'证明办理方式需向学院确认。':''}</p>
+ <small>${stamp}。${tip}按未舍入值判断，不代表录取。${v.demo?'当前为示例。':''}</small></div>
+ <div class="rounds">${p.rows.map(x=>`<button aria-pressed="${x.i===i}" class="round ${x.i===i?'chosen':''}" onclick="changeRound(${x.i})">
+ <span class="pair"><b>${name[x.i]}</b><span class="flag ${x.viable?'good':''}">${x.reason}</span></span>
+ <span class="metric">${!x.pass&&x.gpa.toFixed(2)===p.goal.toFixed(2)?'&lt; '+p.goal.toFixed(2):x.gpa.toFixed(2)} <small>/ ${p.goal.toFixed(2)} 目标</small></span>
+ <span class="meter"><i style="width:${100*x.gpa/+v.scale}%"></i><em style="left:${100*p.goal/+v.scale}%"></em></span>
+ <span class="date-row"><span>${dateLabel(x.start)}<small>最晚启动</small></span>→<span>${dateLabel(x.end)}<small>申请截止</small></span></span>
+ <span class="info">${roundInfo(x,p)}</span></button>`).join('')}</div>
+ <div class="printonly">推演日期 ${todayText()} · ${planNote()} · 办理预留 ${v.days} 天 · ${name[i]}截止日 ${isoDay(r.end)} · 最晚启动 ${isoDay(r.start)}</div>
+ <div class="plan-list box"><div class="pair"><h2>${name[i]} · 办理清单</h2><span class="tag" id="count-plan">${items.filter((_,j)=>completed.has(i+'-'+j)).length} / ${items.length}</span></div>
+ <small>选择上方批次切换清单 · 修改条件将重置进度</small>
+ ${items.map((x,j)=>`<label class="todo"><input type="checkbox" value="${i}-${j}" ${completed.has(i+'-'+j)?'checked':''} onchange="checkPlan(this)">${esc(x)}</label>`).join('')}
+ <details><summary>查看学校依据和测算方式</summary><p>${byId.cert.answer}</p>${source(byId.cert)}
+ <p>先从截止日减去预留天数。若新成绩在最晚启动日或之前可用，按各阶段绩点乘学分之和除以总学分。假设新成绩届时可出具，未考虑重修替代、免修和成绩单冻结。若截止日已过或办理时间不足，不推荐该批次。</p></details>
+ <div class="choices noprint">${r.late?'':`<button class="primary" onclick="saveDates()">${icon('calendar',17)} 导出日历</button>`}<button class="outline" onclick="print()">打印清单</button><button class="link" onclick="openForm('cert',false,{level:choicePlan.level,kind:choicePlan.kind})">带入证明预检 →</button></div></div></section>`
+}
+
+let preference={}
+const official=(url,title)=>`<a href="${url}" target="_blank" rel="noreferrer">${title} ↗</a>`
+function schoolTiming(p,today){
+ if(!p.dates&&!p.visa)return '<b>初试</b>　政治 / 英语二 / 数学二 / 408'
+ const timeline=p.visa?`需签证　${p.visa[0]} 17:00<br>无需签证　${p.visa[1]} 10:00`:
+ p.dates.map((d,i)=>`<span class="${d<today?'past':''}">${p.dates.length>1?'第 '+(i+1)+' 轮':'申请截止'}　${d}${d<today?' · 已过':''}</span>`).join('<br>')
+ let status='所列日期已过，请复核最新安排'
+ if(p.visa&&!preference.visa)status='先选英国签证情况，再计算余量'
+ else if(p.upcoming.length){
+  try{
+   const delta=deadlineMargin(choicePlan,p.upcoming[0],today)
+   status=`${p.upcoming[0]} · ${delta<0?'还差 '+(-delta)+' 天':delta===0?'没有缓冲时间':'可余 '+delta+' 天'}`
+  }catch{status='请在申请推演补全出分与办证信息'}
+ }
+ return `${timeline}<div class="margin-note">${status}</div>${p.upcoming.length>1?'<button class="outline noprint" onclick="useDates('+programs.findIndex(x=>x.url===p.url)+')">带入最近两轮推演 →</button>':''}`
+}
+function useDates(index){
+ const p=recommend(preference).find(x=>x.url===programs[index].url)
+ if(!p||p.upcoming.length<2)return schools()
+ if(!choicePlan.demo&&!confirm('替换两批日期并清空清单进度？成绩和办理设置会保留。'))return
+ Object.assign(choicePlan,{first:p.upcoming[0],second:p.upcoming[1],source:p.school+' · 第 '+(1+p.dates.indexOf(p.upcoming[0]))+'、'+(1+p.dates.indexOf(p.upcoming[1]))+' 轮'})
+ completed.clear();picked=null;planner()
+}
+function updateSchools(el){
+ preference[el.name]=el.value
+ $('program-results').innerHTML=schoolResults()
+}
+function schoolResults(){
+ const today=todayText()
+ return recommend(preference,today).map(p=>`<article class="box program">
+ <div class="pair"><small>${p.area}</small><small>${p.why}</small></div>
+ <h2>${p.school}</h2><strong>${p.name}</strong>
+ <p>${p.rule}</p><p><b>准备建议　</b>${p.tip}</p>
+ <div class="timeline">${schoolTiming(p,today)}</div>
+ <div>${official(p.url,'招生原文')}　${p.extra?official(p.extra,'入学要求'):''}</div></article>`).join('')
+}
+function schools(){
+ const field=(name,label,opts)=>`<label>${label}<select name="${name}" onchange="updateSchools(this)"><option value="">不限 / 未定</option>${opts.map(v=>`<option ${preference[name]===v?'selected':''}>${v}</option>`).join('')}</select></label>`
+ const today=todayText()
+ const state=today<'2026-10-15'?'正式报名尚未开始':today<='2026-10-24'?'请核对当日报名时段':'本届统考网报已结束'
+ page('schools',`<div class="flight"><div class="overline">2027 入学　 /　 7 个硕士项目</div><h1>考研与留学选校</h1>
+ <p>按地区筛选，按兴趣和本科背景排序。建议供选校调研使用，录取资格和成绩换算请向院校确认。</p></div>
+ <div class="school-filters box">${field('area','申请地区',['国内统考','英国','新加坡','中国香港'])}${field('tag','感兴趣的方向',['计算机','人工智能','数据分析','跨专业'])}${field('bg','本科背景',['计算机或 IT','数学相关','其他专业'])}${field('visa','英国签证情况',['需签证','无需签证'])}</div>
+ <div class="advice"><p><b>国内考研　${state}</b>　正式报名 2026-10-15 至 10-24，初试 12-19 至 12-20。已报名者核对准考证，准备下一届请等新目录。${official(examNotice,'研招公告')}　推免另查本校资格与${official('https://yz.chsi.com.cn/tm/','推免服务系统')}。</p>
+ <p><b>境外申请　${choicePlan.demo?'示例参数':'当前参数'}</b>　按今天或延迟出分日中较晚者，加办证预留，与最近适用截止日比较。按自然日估算，另核对当地时区、名额与送分耗时。<button class="link" onclick="planner()">调整推演参数 →</button></p>
+ <small>官网核对日期 2026-12-13 · 静态资料，点击原文查看更新。准备建议由常启整理。</small></div>
+ <div id="program-results">${schoolResults()}</div>`)
+}
+
+planner()</script></body></html>
 
 <!--
 The MIT License (MIT)

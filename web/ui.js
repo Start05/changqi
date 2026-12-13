@@ -7,7 +7,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 let question='',answers=[]
 function page(id,body){
 
- for(let n of ['home','hall','lib'])$(n).className=n===id?'active':''
+ for(let n of ['home','hall','lib','plan','schools'])$(n).className=n===id?'active':''
  app.innerHTML=body;window.scrollTo(0,0)
 }
 function box(q=''){
@@ -20,7 +20,7 @@ function home(){
  page('home',`<section class="hero">${campus()}<div class="eyebrow">常州工学院　 /　 校园办事助手</div>
  <h1>有事要办？问问常启</h1>${box()}
  <div class="links"><span>试试问</span>${['理论考试因病想缓考，还没有证明','绩点 3.2 能转专业吗','绩点排在前列有没有奖励'].map(q=>`<button onclick="ask('${q}')">${q}</button>`).join('')}</div></section>
- <div class="section pair"><h2>常用事项</h2><button class="link" onclick="hall()">全部 7 项 ${icon('right',16)}</button></div>
+ <button class="outline space" onclick="planner()">交换申请能赶上哪一批？打开推演 →</button><div class="section pair"><h2>常用事项</h2><button class="link" onclick="hall()">全部 7 项 ${icon('right',16)}</button></div>
  ${cards(list.slice(0,6))}
  <div class="section"><h2>政策问答</h2></div>
  <div class="grid">${['奖学金和助学金有什么区别？','对学校处分不服怎么办？','学生享有哪些权利？'].map(q=>`<button class="inline" onclick="ask('${q}')">${q}${icon('right',16)}</button>`).join('')}</div>`)
@@ -52,6 +52,8 @@ function stepCard(a){
 function ask(q){
  if(!q.trim())return
  question=q.trim()
+ if(/考研|选校|院校推荐|大学推荐|留学建议|留学推荐|推免/.test(question))return schools()
+ if(/(留学|交换生|出国|海外|申请批次|升学).*(赶上|哪一批|规划|绩点|截止|推演|时间|排程)|成绩单.*赶上.*申请/.test(question))return planner()
  const choice=awardChoice(question)
  if(choice==='live'){answers=[];showAnswer();return}
  if(choice)return awardPanel(choice)
@@ -105,4 +107,3 @@ function about(){
  $('modal').innerHTML='<h2>常启的资料与运行方式</h2><p>本地使用例句分类与 BM25 检索，将提问关联到办事指引或章程条文。学生可编辑预填信息，规则只作准备提示。</p><p>本版本只在本机处理问题和表单，步骤提示来自收录的办事指引。</p><p class="sub">常州工学院参赛团队。非校方官方平台。历史文件仅供演示，外部来源需联网查看。</p><button class="primary" onclick="$(\'modal\').close()">知道了</button>'
  $('modal').showModal()
 }
-home()

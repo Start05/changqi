@@ -19,3 +19,5 @@ console.log('当前预期为 157 / 158。已知未命中见 holdout.md。')
 
 
 await import('./offline.mjs')
+await import('./rounds.mjs')
+await import('./programs.mjs')

@@ -1,0 +1,1 @@
+{"name":"changqi-ict","version":"2.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node check.mjs"},"engines":{"node":">=22"},"dependencies":{"@electric-sql/pglite":"0.6.3","pg":"8.16.3","redis":"5.8.2"}}
